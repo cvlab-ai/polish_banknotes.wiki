@@ -1,14 +1,11 @@
 SZP_{akronim projektu}_ Informacje o projekcie Projekt grupowy, WETI PG
 
-![](RackMultipart20221112-1-hkny7u_html_a43c1e27831f234d.png)
-
-Dokumentacja Projektu grupowego
-
-Informacje o projekcie
-
-Wydział Elektroniki, Telekomunikacji i Informatyki
-
+<div align="center">
+<h1>Dokumentacja Projektu grupowego<br>
+Informacje o projekcie<br>
+Wydział Elektroniki, Telekomunikacji i Informatyki<br>
 Politechnika Gdańska
+</h1></div>
 
 <table>
     <tr>
@@ -42,65 +39,66 @@ Politechnika Gdańska
     </tr>
 </table>
 
-| **Nazwa dokumentu/akronim:**** Informacje o projekcie – IoP **|** Nr wersji:** {wersja dokumentu np. 1.00}
- |
-| **Odpowiedzialny za dokument:** {nazwisko, imię}
- | **Data pierwszego sporządzenia:** {data wykonania pierwszej wersji dokumentu}
- |
-| **Data ostatniej aktualizacji:** {data wykonania aktualnej wersji dokumentu}
- |
-| **Studia I stopnia, inżynierskie** |
-| **Semestr realizacji Projektu grupowego: 1 _{nie zmieniać}_** |
-| **Historia zmian** |
-| **Wersja** | **Opis modyfikacji** | **Rozdział / strona** | **Autor modyfikacji** | **Data** |
-| 1.00
- | {opis np. wstępna wersja}
- | {np. całość}
- | {nazwisko, imię}
- | {data zmiany}
- |
-| {wersja}
- | {opis np. dodanie etapu C}
- | {np. pkt 2, 2.3}
- | {nazwisko, imię}
- | {data zmiany}
- |
+**Historia zmian**
 
-##
+<table>
+    <tr>
+        <td>Wersja</td>
+        <td>Opis modyfikacji</td>
+        <td>Rozdział / strona</td>
+        <td>Autor modyfikacji</td>
+        <td>Data</td>
+    </tr>
+    <tr>
+        <td>1.00 </td>
+        <td>{opis np. wstępna wersja} </td>
+        <td>{np. całość} </td>
+        <td>{nazwisko, imię} </td>
+        <td>{data zmiany} </td>
+    </tr>
+    <tr>
+        <td>{wersja} </td>
+        <td>{opis np. dodanie etapu C} </td>
+        <td>{np. pkt 2, 2.3} </td>
+        <td>{nazwisko, imię} </td>
+        <td>{data zmiany}</td>
+    </tr>
+</table>
 
+***
 # **Spis treści**
 
-[1Wprowadzenie - o dokumencie 3](# __RefHeading___ Toc114649494)
+1. [Wprowadzenie - o dokumencie](#wprowadzenie---o-dokumencie)
 
-[1.1Cel dokumentu 3](# __RefHeading___ Toc114649495)
+    1. [Cel dokumentu](#cel-dokumentu)
 
-[1.2Odbiorcy 3](# __RefHeading___ Toc114649496)
+    2. [Odbiorcy](#odbiorcy)
 
-[1.3Terminologia 3](# __RefHeading___ Toc114649497)
+    3. [Terminologia](#terminologia)
 
-[2Cel i założenia projektu 3](# __RefHeading___ Toc114649498)
+2. [Cel i założenia projektu](#cel-i-założenia-projektu)
 
-[2.1Cel projektu 3](# __RefHeading___ Toc114649499)
+    [2.1Cel projektu 3](# __RefHeading___ Toc114649499)
 
-[2.2Założenia projektu 3](# __RefHeading___ Toc114649500)
+    [2.2Założenia projektu 3](# __RefHeading___ Toc114649500)
 
-[2.2.1Tytuł podpunktu 3](# __RefHeading___ Toc114649501)
+    [2.2.1Tytuł podpunktu 3](# __RefHeading___ Toc114649501)
 
 [3Organizacja projektu 3](# __RefHeading___ Toc114649502)
 
-[3.1Zespół projektowy 3](# __RefHeading___ Toc114649503)
+    [3.1Zespół projektowy 3](# __RefHeading___ Toc114649503)
 
-[3.2Nadzór nad projektem 3](# __RefHeading___ Toc114649504)
+    [3.2Nadzór nad projektem 3](# __RefHeading___ Toc114649504)
 
-[3.3Infrastruktura komunikacyjna 3](# __RefHeading___ Toc114649505)
+    [3.3Infrastruktura komunikacyjna 3](# __RefHeading___ Toc114649505)
 
-[3.4Zarządzanie jakością w projekcie 4](# __RefHeading___ Toc114649506)
+    [3.4Zarządzanie jakością w projekcie 4](# __RefHeading___ Toc114649506)
 
 [4Analiza ryzyka i zarządzanie ryzykiem w projekcie 4](# __RefHeading___ Toc114649507)
 
-# 1Wprowadzenie - o dokumencie
+# Wprowadzenie - o dokumencie
 
-## 1.1Cel dokumentu
+## Cel dokumentu
 
 {nie zmieniać }
 
