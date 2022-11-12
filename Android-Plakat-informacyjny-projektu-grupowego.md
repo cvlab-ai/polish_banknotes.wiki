@@ -1,0 +1,1 @@
+Plakat informacyjny projektu grupowego
