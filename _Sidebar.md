@@ -8,3 +8,6 @@
  * [Plakat informacyjny Projektu grupowego](https://github.com/cvlab-ai/polish_banknotes/wiki/iOS-Plakat-informacyjny-Projektu-grupowego)
  * [Raport semestralny](https://github.com/cvlab-ai/polish_banknotes/wiki/iOS-Raport-semestralny)
  * [Raport końcowy](https://github.com/cvlab-ai/polish_banknotes/wiki/iOS-Raport-ko%C5%84cowy)
+
+## Dodatkowe
+ * []()
