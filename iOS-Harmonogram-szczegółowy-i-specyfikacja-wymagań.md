@@ -1,1 +1,1 @@
-# Harmonogram szczegółowy i specyfikacja wymagań
+Harmonogram szczegółowy i specyfikacja wymagań
