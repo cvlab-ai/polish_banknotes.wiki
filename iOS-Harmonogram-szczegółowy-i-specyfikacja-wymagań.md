@@ -75,17 +75,17 @@ Politechnika Gdańska
 
     1. [Opis etapów wytwarzania (prowadzenia projektu)](#opis-etapów-wytwarzania-(prowadzenia-projektu))
 
-        1. [Etap A (nazwa etapu)](#etap-a-(nazwa-etapu))
+        1. [Etap A (nazwa etapu)](#etap-a-nazwa-etapu)
 
-        2. [Etap B (nazwa etapu)](#etap-b-(nazwa-etapu))
+        2. [Etap B (nazwa etapu)](#etap-b-nazwa-etapu)
 
 3. [Planowany podział zadań i ról w projekcie w zespole projektowym](#planowany-podział-zadań-i-ról-w-projekcie-w-zespole-projektowym)
 
     1. [Opis zadań planowanych do realizacji ze wskazaniem osób odpowiedzialnych](#opis-zadań-planowanych-do-realizacji-ze-wskazaniem-osób-odpowiedzialnych)
 
-        1. [Nazwa zadania/roli](#nazwa-zadania/roli)
+        1. [Nazwa zadania/roli](#nazwa-zadaniaroli)
 
-        2. [Nazwa zadania/roli](#nazwa-zadania/roli)
+        2. [Nazwa zadania/roli](#nazwa-zadaniaroli)
 
 4. [Wymagania dla produktu i kryteria akceptacji](#wymagania-dla-produktu-i-kryteria-akceptacji)
 
