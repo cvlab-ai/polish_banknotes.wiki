@@ -15,8 +15,8 @@
  * [Raport końcowy](https://github.com/cvlab-ai/polish_banknotes/wiki/iOS-Raport-ko%C5%84cowy)
 
 ## Dodatkowe
-**Android**
+### Android
  * [TalkBack](https://github.com/cvlab-ai/polish_banknotes/wiki/Research-i-specyfikacja-TalkBack-w-aplikacji-na-Androida.-(TEST))
 
-**iOS**
+### iOS
  * []()
