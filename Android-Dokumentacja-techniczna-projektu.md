@@ -33,7 +33,7 @@ Politechnika Gdańska
         <td>Studia I stopnia, inżynierskie</td>
     </tr>
     <tr>
-        <td>Semestr realizacji Projektu grupowego: 1 {nie zmieniać}</td>
+        <td>Semestr realizacji Projektu grupowego: {wpisać 1 lub 2}</td>
     </tr>
 </table>
 
