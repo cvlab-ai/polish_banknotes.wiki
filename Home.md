@@ -1,1 +1,1 @@
-Welcome to the polish_banknotes wiki!
+Hej, witamy na Wiki naszego projektu!
