@@ -23,14 +23,11 @@ Politechnika Gdańska
         <td>Nr wersji:  {wersja dokumentu np. 1.00} </td>
     </tr>
     <tr>
-        <td rowspan=4>Odpowiedzialny za dokument: {nazwisko, imię} </td>
+        <td rowspan=3>Odpowiedzialny za dokument: {nazwisko, imię} </td>
         <td>Data pierwszego sporządzenia:  {data wykonania pierwszej wersji dokumentu} </td>
     </tr>
     <tr>
         <td>Data ostatniej aktualizacji:  {data wykonania aktualnej wersji dokumentu} </td>
-    </tr>
-    <tr>
-        <td>Studia I stopnia, inżynierskie</td>
     </tr>
     <tr>
         <td>Semestr realizacji Projektu grupowego: {wpisać 1 lub 2}</td>
