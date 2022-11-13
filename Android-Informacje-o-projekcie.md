@@ -39,7 +39,7 @@ Politechnika Gdańska
 
 **Historia zmian**
 
-<table style="width:100%">
+<table>
     <tr>
         <td>Wersja</td>
         <td>Opis modyfikacji</td>
