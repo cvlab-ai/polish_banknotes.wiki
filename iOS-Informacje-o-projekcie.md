@@ -1,6 +1,6 @@
 <div align="center">
-<h1>Dokumentacja Projektu grupowego<br>
-Informacje o projekcie<br>
+<h1>Dokumentacja Projektu grupowego<br><br>
+<i>Informacje o projekcie</i><br><br>
 Wydział Elektroniki, Telekomunikacji i Informatyki<br>
 Politechnika Gdańska
 </h1></div>
