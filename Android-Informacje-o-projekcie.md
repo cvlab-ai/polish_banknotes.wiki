@@ -17,7 +17,7 @@ Politechnika Gdańska
     </tr>
 </table>
 
-<table style="width:100%">
+<table>
     <tr>
         <td>Nazwa dokumentu/akronim: Informacje o projekcie – IoP</td>
         <td>Nr wersji:  {wersja dokumentu np. 1.00} </td>
@@ -39,7 +39,7 @@ Politechnika Gdańska
 
 **Historia zmian**
 
-<table>
+<table style="width:100%">
     <tr>
         <td>Wersja</td>
         <td>Opis modyfikacji</td>
