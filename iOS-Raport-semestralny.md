@@ -77,6 +77,14 @@ Politechnika Gdańska
 
     2. [Zakres wykonanych prac i ich charakterystyka](#zakres-wykonanych-prac-i-ich-charakterystyka)
 
+        1. [Publikacja zbioru danych oraz kodu](#publikacja-zbioru-danych-oraz-kodu)
+
+        2. [Rozbudowa zbioru danych](#rozbudowa-zbioru-danych)
+
+        3. [Budowa i trening sieci neuronowych](#budowa-i-trening-sieci-neuronowych)
+
+        4. [Aplikacja mobilna](#aplikacja-mobilna)
+
     3. [Charakterystyka pracy zespołowej](#charakterystyka-pracy-zespołowej)
 
     4. [Osiągnięte wyniki](#osiągnięte-wyniki)
@@ -93,8 +101,6 @@ Politechnika Gdańska
 
 ## Cel dokumentu
 
-_{nie zmieniać}_
-
 Celem dokumentu jest okresowe wskazanie wykonanych prac z podaniem ich krótkiej charakterystyki, wskazanie rozbieżności wykonywanych prac w stosunku do planowanych, podsumowanie prac z wykazaniem pracy zespołowej, krótkie wskazanie planów na II semestr oraz wyspecyfikowanie listy dokumentów, wytworzonych w projekcie (wersji końcowych), które zostały umieszczone i zatwierdzone przez opiekuna w serwisie SPG.
 
 ## Zakres dokumentu
@@ -103,7 +109,14 @@ _{określenie, co wchodzi w zakres dokumentu, a co nie wchodzi, ew. wskazanie na
 
 ## Odbiorcy
 
-_{określenie adresatów dokumentu, może być to typ odbiorcy; tu: zleceniobiorca (Katedra), członkowie zespołu projektowego oraz wymienione z nazwiska osoby, do których dokument ma dotrzeć}_
+Odbiorcami dokumentu są odpowiednio:
+- Opiekun projektu: mgr inż. Jan Cychnerski
+- Koordynator katedralny: dr inż. Jarosław Kuchta, prof. uczelni
+- Członkowie zespołu projektowego:
+    - Anton Delinac
+    - Stanisław Smykowski
+    - Mateusz Sowiński  
+    - Miłosz Chojnacki
 
 ## Terminologia
 
@@ -113,11 +126,32 @@ _{wyjaśnienie używanych w dokumencie pojęć i skrótów, oznaczenia używane 
 
 ## Założenia początkowe
 
-_{tu należy przypomnieć w telegraficznym skrócie założenia przyjęte na starcie}_
+- rozbudowa zbioru danych (filmów polskich banknotów)
+
+- budowa, trening i testy sieci neuronowych do detekcji i/lub klasyfikacji obrazów banknotów
+
+- implementacja
+aplikacji mobilnej na system iOS przystosowanej do wykorzystania przez osoby
+niewidome oraz niedowidzące, umożliwiającej uruchomienie wytworzonych
+sieci neuronowych w czasie rzeczywistym
+
+- publikacja zbioru danych oraz kodu jako projekt open-source
 
 ## Zakres wykonanych prac i ich charakterystyka
 
 _{tu należy rzeczowo opisać główne prace wykonane w I semestrze z podaniem krótkiej ich charakterystyki, może być tabela}_
+
+### Publikacja zbioru danych oraz kodu
+
+Wraz z zespołem odpowiedzialnym za aplikację mobilną na system Android założyliśmy z pomocą opiekuna repozytorium GitHub oraz stworzyliśmy projekt, na którym tworzymy zadania i przypisujemy do odpowiednich osób. 
+
+### Rozbudowa zbioru danych
+
+
+
+### Budowa i trening sieci neuronowych
+
+### Aplikacja mobilna
 
 ## Charakterystyka pracy zespołowej
 
@@ -162,3 +196,4 @@ _Tabela. 3.1. Specyfikacja opracowanych dokumentów w 1 semestrze_
         <td></td>
     </tr>
 </table>
+
