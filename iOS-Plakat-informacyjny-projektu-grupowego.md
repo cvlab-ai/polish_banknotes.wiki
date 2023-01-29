@@ -59,3 +59,4 @@ KATEDRA PEŁNA NAZWA
 
 
 
+[PG_WETI_Plakat.pdf](https://github.com/cvlab-ai/polish_banknotes/files/10531013/PG_WETI_Plakat.pdf)
