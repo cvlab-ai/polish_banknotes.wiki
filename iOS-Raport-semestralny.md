@@ -278,17 +278,17 @@ _Tabela. 3.1. Specyfikacja opracowanych dokumentów w 1 semestrze_
     <tr>
         <td>1</td>
         <td>Informacje o projekcie</td>
-        <td></td>
+        <td>IoP.pdf</td>
     </tr>
     <tr>
         <td>2</td>
         <td>Dokumentacja techniczna projektu</td>
-        <td></td>
+        <td>DTP.pdf</td>
     </tr>
     <tr>
         <td>3</td>
         <td>Harmonogram szczegółowy i specyfikacja wymagań</td>
-        <td></td>
+        <td>HSiSW.pdf</td>
     </tr>
     <tr>
         <td>4</td>
@@ -298,7 +298,7 @@ _Tabela. 3.1. Specyfikacja opracowanych dokumentów w 1 semestrze_
     <tr>
         <td>4</td>
         <td>Raport semestralny</td>
-        <td></td>
+        <td>RS.pdf</td>
     </tr>
 </table>
 
