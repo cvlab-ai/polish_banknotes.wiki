@@ -138,34 +138,34 @@ Tabela 3.1. Członkowie zespołu projektowego
         <td>E-mail kontaktowy</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>1.</td>
+        <td>Jakub Dajczak</td>
+        <td>Project leader</td>
+        <td>s184347@student.pg.edu.pl</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>2.</td>
+        <td>Anton Delinac</td>
+        <td>Machine Learning Developer</td>
+        <td>s184673@student.pg.edu.pl</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>3.</td>
+        <td>Stanisław Smykowski</td>
+        <td>Data Engineer</td>
+        <td>s184787@student.pg.edu.pl</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>4.</td>
+        <td>Mateusz Sowiński</td>
+        <td>Data Engineer</td>
+        <td>s165434@student.pg.edu.pl</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>5.</td>
+        <td>Miłosz Chojnacki</td>
+        <td>IOS Developer</td>
+        <td>s184934@student.pg.edu.pl</td>
     </tr>
 </table>
 
