@@ -108,7 +108,7 @@ Celem dokumentu jest okresowe wskazanie wykonanych prac z podaniem ich krótkiej
 
 ## Zakres dokumentu
 
-_{określenie, co wchodzi w zakres dokumentu, a co nie wchodzi, ew. wskazanie na dokumenty powiązane}_
+Dokument opisuje cele, zadania oraz osiągnięcia i pozwala zobrazować jak przebiegała praca w tym semestrze. Na końcu dokumentu znajduje się tabela załączników, gdzie można zapoznać się z innymi aspektami naszej pracy.
 
 ## Odbiorcy
 
@@ -126,6 +126,8 @@ Odbiorcami dokumentu są odpowiednio:
 
 iOS – system operacyjny Apple Inc. dla urządzeń mobilnych iPhone, iPod touch oraz iPad.
 
+Android – system operacyjny z jądrem Linux dla urządzeń mobilnych takich jak telefony komórkowe, smartfony, tablety i netbooki.
+
 sieć neuronowa - statystyczny model obliczeniowy stosowany w uczeniu maszynowym.
 
 open-source - rodzaj oprogramowania komputerowego, w którym kod źródłowy jest wydawany na podstawie licencji, na mocy której właściciel praw autorskich przyznaje użytkownikom prawa do badania, zmiany i rozpowszechniania oprogramowania w ramach licencji wolnego oprogramowania.
@@ -136,7 +138,7 @@ OneDrive - wirtualny dysk autorstwa Microsoft.
 
 App Store – platforma dystrybucji cyfrowej z aplikacjami dla iPada, iPhone'a oraz iPoda touch, stworzona przez Apple Inc.
 
-_{wyjaśnienie używanych w dokumencie pojęć i skrótów, oznaczenia używane wewnątrz dokumentu np. oznaczenia wymagań}_
+Tensorflow - biblioteka programistyczna napisana przez Google Brain Team. Wykorzystywana jest w uczeniu maszynowym i głębokich sieciach neuronowych.
 
 # Rezultaty projektu
 
@@ -169,7 +171,7 @@ Następnym etapem było wykonywanie zdjęć/filmów, na które przeznaczyliśmy 
 
 ### Budowa i trening sieci neuronowych
 
-Do implementacji sieci neuronowej wykorzystano bibliotekę Tensorflow w wersji 2.4.1 opartą na języku Python 3.8.10. Komponenty fizyczne tj. karty graficzne - użyte do treningu modelu predykcyjnego - udostępnione zostały przez Katedrę Architektury Systemów Komputerowych. Model użytej karty graficznej to NVIDIA A40.
+Do treningu sieci korzystaliśmy z serwera DGX station udostępnionego nam przez Katedrę Inżynierii Biomedycznej. Do implementacji sieci neuronowej wykorzystano bibliotekę Tensorflow w wersji 2.4.1 opartą na języku Python 3.8.10. Komponenty fizyczne tj. karty graficzne - użyte do treningu modelu predykcyjnego - udostępnione zostały przez Katedrę Architektury Systemów Komputerowych. Model użytej karty graficznej to NVIDIA A40.
 
 ### Przygotowanie aplikacji mobilnej
 
@@ -180,10 +182,12 @@ Do implementacji sieci neuronowej wykorzystano bibliotekę Tensorflow w wersji 2
 _ **{tu należy rzeczowo wskazać, kto co wykonywał, w jaki sposób kierowano projektem, jak przydzielano zadania, wskazać wkład poszczególnych osób w proces tworzenia produktu, dokumentowania, obsługi systemu SPG, współpracy z klientem, opiekunem itp.; należy wykazać jak realizowano pracę zespołową, może być tabela}** _
 
 Każda osoba w naszym zespole miała swoją rolę oraz zadania, za które była odpowiedzialna.
-
 |Członek zespołu|Rola|
 |---|---|
 |Jakub Dajczak|Kierownik zespołu|
+# TODO
+
+Za treningi sieci odpowiedzialny był Anton Delinac, pliki z serwisu OneDrive przesłał na serwer Jakub Dajczak. Przygotowywaniem danych zajmowali się Stanisław Smykowski oraz Mateusz Sowiński, za aplikację mobilną odpowiedzialny był Miłosz Chojnacki.
 
 Zadania przypisywaliśmy z wykorzystaniem systemu GitHub i wbudowanej w platformę funkcji projektu. Każdy z członków miał możliwość ich podglądu oraz edycji. Plan zadań ustalał kierownik z klientem/opiekunem projektu. Spotkania odbywały się co 2 tygodnie(kiedy była taka możliwość). Trwały w okolicach 40-60 min. Omawiany był na nich dotychczasowy progres, wykonane zadania i przyszłe cele. Kierownik przygotowywał podsumowanie dotyczące tego spotkania i udostępniał je na serwisie GitHub korzystając z funkcji dyskusji.
 
@@ -197,10 +201,6 @@ Podczas sprzątania i analizy danych z poprzednich lat, wraz z zespołem, który
 |Anton Delinac|100|
 |Stanisław Smykowski|50|
 |Mateusz Sowiński|500|
-
-Do treningu sieci korzystaliśmy z serwera DGX station udostępnionego nam przez Katedrę Inżynierii Biomedycznej. Za treningi sieci odpowiedzialny był Anton Delinac, pliki z serwisu OneDrive przesłał na serwer Jakub Dajczak.
-
-Za aplikację mobilną odpowiedzialny był Miłosz Chojnacki.
 
 ## Osiągnięte wyniki
 
@@ -219,8 +219,6 @@ Problematycznym okazał się czas i pogodzenie zadań wraz z rosnącą liczbą z
 ## Postanowienia
 
 Na drugi semestr planujemy przygotować finalną aplikację mobilną, z pomocą finansową udostępnić ją w sklepie App Store. Sieć neuronową, którą przygotowujemy, chcemy doszkolić i wybrać najlepszą pomiędzy dwoma zespołami (Android i iOS). Chcemy również przeprowadzić testy z potencjalnymi użytkownikami.
-
-_{jeśli ustalenia z opiekunem wymagają jakichś zmian w stosunku do pierwotnych założeń projektu, to należy je opisać w kontekście prac planowanych w II semestrze}_
 
 ## Plany na kolejny semestr prac
 
