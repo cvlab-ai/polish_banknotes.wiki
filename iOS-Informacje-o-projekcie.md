@@ -48,18 +48,11 @@ Politechnika Gdańska
         <td>Data</td>
     </tr>
     <tr>
-        <td>1.00 </td>
-        <td>{opis np. wstępna wersja} </td>
-        <td>{np. całość} </td>
-        <td>{nazwisko, imię} </td>
-        <td>{data zmiany} </td>
-    </tr>
-    <tr>
-        <td>{wersja} </td>
-        <td>{opis np. dodanie etapu C} </td>
-        <td>{np. pkt 2, 2.3} </td>
-        <td>{nazwisko, imię} </td>
-        <td>{data zmiany}</td>
+        <td>1.00</td>
+        <td>pierwsza wersja</td>
+        <td>całość</td>
+        <td>Mateusz Sowiński</td>
+        <td>30.01.2023</td>
     </tr>
 </table>
 
@@ -98,17 +91,15 @@ Politechnika Gdańska
 
 ## Cel dokumentu
 
-{nie zmieniać }
-
 Celem dokumentu jest uporządkowanie podstawowych informacji o projekcie, wykonawcach, temacie, zakresie projektu, wstępnie planowanym zakresie prac, zarządzaniu jakością i wykonanie uproszczonej analizy ryzyka.
 
  ## Odbiorcy
 
-{określenie adresatów dokumentu, może być to typ odbiorcy; tu: zleceniobiorca (Katedra), członkowie zespołu projektowego oraz wymienione z nazwiska osoby, do których dokument ma dotrzeć}
+TODO JD {określenie adresatów dokumentu, może być to typ odbiorcy; tu: zleceniobiorca (Katedra), członkowie zespołu projektowego oraz wymienione z nazwiska osoby, do których dokument ma dotrzeć}
 
  ## Terminologia
 
-{wyjaśnienie używanych w dokumencie pojęć i skrótów, oznaczenia używane wewnątrz dokumentu np. oznaczenia wymagań}
+TODO JD {wyjaśnienie używanych w dokumencie pojęć i skrótów, oznaczenia używane wewnątrz dokumentu np. oznaczenia wymagań}
 
  # Cel i założenia projektu
 
@@ -122,9 +113,6 @@ Celem projektu jest rozwój aplikacji mobilnej dla osób niewidomych, która umo
 - Budowa, trening i testy sieci neuronowych do detekcji i/lub klasyfikacji obrazów banknotów
 - Implementacja aplikacji mobilnej na system IOS przystosowanej do wykorzystania przez osoby niewidome oraz niedowidzące, umożliwiającej uruchomienie wytworzonych sieci neuronowych w czasie rzeczywistym
 - Publikacja zbioru danych oraz kodu jako projekt open-source
- ### Tytuł podpunktu
-
-{wpisać właściwe dla projektu}
 
  # Organizacja projektu
 
@@ -207,8 +195,8 @@ Tabela 3.2. Osoby pełniące nadzór nad projektem
 
 {w tym punkcie należy zaplanować organizacyjne aspekty realizacji projektu; to znaczy, że zespół projektowy, w porozumieniu ze swoim opiekunem, powinien ustalić oraz spisać planowane formy i terminy konsultacji na trzech płaszczyznach:
 
-1. spotkań studentów z opiekunem projektu – studenci z opiekunem powinni zaplanować oraz opisać metody i formy współpracy wraz ze wstępnym harmonogramem spotkań. W tym punkcie należy opisać również, w jaki sposób opiekun będzie otrzymywał informację o postępach w projekcie
-2. współpracy zespołu z klientem - studenci powinni opisać, w jaki sposób planują współpracować z klientem (zwłaszcza, jeśli jest to klient zewnętrzny)
+1. TODO JD spotkań studentów z opiekunem projektu – studenci z opiekunem powinni zaplanować oraz opisać metody i formy współpracy wraz ze wstępnym harmonogramem spotkań. W tym punkcie należy opisać również, w jaki sposób opiekun będzie otrzymywał informację o postępach w projekcie
+2. TODO JD współpracy zespołu z klientem - studenci powinni opisać, w jaki sposób planują współpracować z klientem (zwłaszcza, jeśli jest to klient zewnętrzny)
 3. Kanały komunikacji:
     - Serwer Discord - chat, kanał głosowy
     - GitHub - repozytorium kodu, dokumentacja (wiki), zadania (issues)
