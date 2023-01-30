@@ -113,12 +113,23 @@ Odbiorcami dokumentu są odpowiednio:
 - Opiekun projektu: mgr inż. Jan Cychnerski
 - Koordynator katedralny: dr inż. Jarosław Kuchta, prof. uczelni
 - Członkowie zespołu projektowego:
+    - Jakub Dajczak
     - Anton Delinac
     - Stanisław Smykowski
     - Mateusz Sowiński  
     - Miłosz Chojnacki
 
 ## Terminologia
+
+iOS – system operacyjny Apple Inc. dla urządzeń mobilnych iPhone, iPod touch oraz iPad.
+
+sieć neuronowa - statystyczny model obliczeniowy stosowany w uczeniu maszynowym.
+
+open-source - rodzaj oprogramowania komputerowego, w którym kod źródłowy jest wydawany na podstawie licencji, na mocy której właściciel praw autorskich przyznaje użytkownikom prawa do badania, zmiany i rozpowszechniania oprogramowania w ramach licencji wolnego oprogramowania.
+
+GitHub - hostingowy serwis internetowy przeznaczony do projektów programistycznych wykorzystujących system kontroli wersji Git.
+
+OneDrive - wirtualny dysk autorstwa Microsoft.
 
 _{wyjaśnienie używanych w dokumencie pojęć i skrótów, oznaczenia używane wewnątrz dokumentu np. oznaczenia wymagań}_
 
