@@ -20,7 +20,7 @@ Politechnika Gdańska
 <table>
     <tr>
         <td>Nazwa dokumentu/akronim: Informacje o projekcie – IoP</td>
-        <td>Nr wersji: 1.00</td>
+        <td>Nr wersji: 1.01</td>
     </tr>
     <tr>
         <td rowspan=4>Odpowiedzialny za dokument: Mateusz Sowiński, Jakub Dajczak</td>
@@ -52,6 +52,13 @@ Politechnika Gdańska
         <td>pierwsza wersja</td>
         <td>całość</td>
         <td>Mateusz Sowiński</td>
+        <td>30.01.2023</td>
+    </tr>
+    <tr>
+        <td>1.01</td>
+        <td>Uzupełnienie informacji</td>
+        <td>całość</td>
+        <td>Jakub Dajczak</td>
         <td>30.01.2023</td>
     </tr>
 </table>
@@ -95,11 +102,29 @@ Celem dokumentu jest uporządkowanie podstawowych informacji o projekcie, wykona
 
  ## Odbiorcy
 
-TODO JD {określenie adresatów dokumentu, może być to typ odbiorcy; tu: zleceniobiorca (Katedra), członkowie zespołu projektowego oraz wymienione z nazwiska osoby, do których dokument ma dotrzeć}
+Odbiorcami dokumentu są odpowiednio:
+- Opiekun projektu: mgr inż. Jan Cychnerski
+- Koordynator katedralny: dr inż. Jarosław Kuchta, prof. uczelni
+- Członkowie zespołu projektowego:
+    - Jakub Dajczak
+    - Anton Delinac
+    - Stanisław Smykowski
+    - Mateusz Sowiński  
+    - Miłosz Chojnacki
 
  ## Terminologia
 
-TODO JD {wyjaśnienie używanych w dokumencie pojęć i skrótów, oznaczenia używane wewnątrz dokumentu np. oznaczenia wymagań}
+iOS – system operacyjny Apple Inc. dla urządzeń mobilnych iPhone, iPod touch oraz iPad.
+
+sieć neuronowa - statystyczny model obliczeniowy stosowany w uczeniu maszynowym.
+
+open-source - rodzaj oprogramowania komputerowego, w którym kod źródłowy jest wydawany na podstawie licencji, na mocy której właściciel praw autorskich przyznaje użytkownikom prawa do badania, zmiany i rozpowszechniania oprogramowania w ramach licencji wolnego oprogramowania.
+
+GitHub - hostingowy serwis internetowy przeznaczony do projektów programistycznych wykorzystujących system kontroli wersji Git.
+
+Discord – bezpłatna usługa internetowa oparta na chmurze, służąca do rozmów głosowych i komunikacji za pomocą wiadomości tekstowych z możliwością umieszczania zdjęć oraz filmów, zaprojektowana początkowo jako platforma skierowana dla graczy komputerowych.
+
+Messenger (inaczej: Facebook Messenger) – komunikator internetowy stworzony przez Metę. Służy do wysyłania wiadomości, zdjęć, filmów, naklejek i innych plików, a także pozwala reagować na wiadomości znajomych i wchodzić w interakcje z botami.
 
  # Cel i założenia projektu
 
@@ -191,13 +216,15 @@ Tabela 3.2. Osoby pełniące nadzór nad projektem
 
  ## Infrastruktura komunikacyjna
 
-1. TODO JD spotkań studentów z opiekunem projektu – studenci z opiekunem powinni zaplanować oraz opisać metody i formy współpracy wraz ze wstępnym harmonogramem spotkań. W tym punkcie należy opisać również, w jaki sposób opiekun będzie otrzymywał informację o postępach w projekcie
-2. TODO JD współpracy zespołu z klientem - studenci powinni opisać, w jaki sposób planują współpracować z klientem (zwłaszcza, jeśli jest to klient zewnętrzny)
-3. Kanały komunikacji:
+1. Komunikacja z klientem/opiekunem projektu:
+    * komunikacja odbywała się w sposób hybrydowy,
+    * kierownik projektu spotykał się z opiekunem raz na dwa tygodnie w celu ustalenia dalszych zadań oraz podsumowania wykonanych zadań, następnie przekazywał informację otrzymane od opiekuna na serwisie GitHub w zakładce dyskusje.
+    * opiekun był dostępny na własnym serwerze discord gdzie został założony kanał specialnie dla zespołu do komunikacji online.
+2. Kanały komunikacji:
     - Serwer Discord - chat, kanał głosowy
     - GitHub - repozytorium kodu, dokumentacja (wiki), zadania (issues)
     - Messanger - chat, kanał głosowy
-4. Proces wytwarzania oprogramowania:
+3. Proces wytwarzania oprogramowania:
     - Stworzenie zadania (issue) na GitHub
     - Stworzenie odgałęzienia (branch) od głównej gałęzi (master branch)
     - Stworzenie kodu/dokumentacji/zbioru danych
@@ -205,7 +232,7 @@ Tabela 3.2. Osoby pełniące nadzór nad projektem
     - Weryfikacja poprawności wprowadzonych zmian przez Lidera projektu (Jakub Dajczak)
     - Ewentualne poprawki i ponowna weryfikacja poprawności
     - Przyłączenie zmian (merge) do głównej gałęzi (master branch)
-5. Zadania Lidera projektu:
+4. Zadania Lidera projektu:
     - Kontakt z opiekunem projektu
     - Kontakt z klientem
     - Koordynacja przebiegu prac
@@ -221,7 +248,6 @@ Zapewnienie jakości w projekcie odbywa się przez:
 - Spotkania z opiekunem/klientem, gdzie ustalany jest zakres prac na najbliższy okres, oraz datę następnego spotkania
 
 # Analiza ryzyka i zarządzanie ryzykiem w projekcie
-
 
 Tabela 4.1. Ryzyka w projekcie
 <table>
