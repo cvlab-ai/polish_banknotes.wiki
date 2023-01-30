@@ -118,8 +118,6 @@ Celem projektu jest rozwój aplikacji mobilnej dla osób niewidomych, która umo
 
  ## Zespół projektowy
 
-{w tym punkcie należy wypełnić tabelkę określającą role poszczególnych osób w realizacji projektu oraz podać kontaktowy adres e-mailowy do każdej z osób}
-
 Tabela 3.1. Członkowie zespołu projektowego
 <table>
     <tr>
