@@ -80,8 +80,6 @@ Politechnika Gdańska
 
     2. [Założenia projektu](#założenia-projektu)
 
-        1. [Tytuł podpunktu](#tytuł-podpunktu)
-
 3. [Organizacja projektu](#organizacja-projektu)
 
     1. [Zespół projektowy](#zespół-projektowy)
