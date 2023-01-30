@@ -97,10 +97,46 @@ _{określenie adresatów dokumentu, może być to typ odbiorcy; tu: zleceniobior
 
 _{wyjaśnienie używanych w dokumencie pojęć i skrótów, oznaczenia używane wewnątrz dokumentu np. oznaczenia wymagań}_
 
+<table>
+    <tr>
+        <td>ANN</td>
+        <td>sztuczna sieć neuronowa (ang. artificial neural network)</td>
+    </tr>
+    <tr>
+        <td>węzeł</td>
+        <td>sztuczny neuron, wiele węzłów tworzy warstwę sieci</td>
+    </tr>
+    <tr>
+        <td>wyjście</td>
+        <td>wynik otrzymany na danym węźle po operacjach matematycznych</td>
+    </tr>
+    <tr>
+        <td>Tensorflow</td>
+        <td>biblioteka programistyczna napisana przez Google Brain Team. Wykorzystywana jest w uczeniu maszynowym i głębokich sieciach neuronowych.</td>
+    </tr>
+</table>
+
 # Dokumentacja techniczna projektu
 
 _{o zakresie dokumentacji decyduje opiekun, tu należy zacząć opis rozwiązania technicznego wg zaleceń opiekuna, w układzie redakcyjnym najlepiej oddającym charakter projektu – kolejne rozdziały, podrozdziały, punkty}_
 
+## 1. Sieć neuronowa
+
+W celu rozpoznawania banknotów za pomocą kamery, użyto model sieci neuronowej.
+
+### 1.1 Głębokie uczenie
+
+Głębokie uczenie to metody uczenia maszynowego zbudowane z wielu warstw realizujących nieliniowe transformacje, które składają się na model hierarchiczny. Warstwy tworzą kolejne poziomy abstrakcji, najniższe warstwy reprezentują najprostsze cechy danych wejściowych, wyższe warstwy generują bardziej ogólne koncepty bazując na relacjach z poprzednich warstw.
+
+### 1.2 Sztuczne sieci neuronowe
+
+Sztuczne sieci neuronowe, czyli ANN, złożone są z warstw węzłów, które obejmują warstwę wejściową, ukryte warstwy oraz warstwę wyjściową. Każdy ze sztucznych neuronów, czyli wspomnianych węzłów, łączy się z kolejnymi oraz ma przypisaną wartość i próg. W przypadku, kiedy wyjście dowolnego z nich przekracza odpowiednią wartość, jest on aktywowany podczas przesyłania danych do następnej warstwy sieci neuronowej. Jeżeli natomiast wyjście danego węzła nie przekracza przypisanych wartości, dane nie zmieniają miejsca pobytu i pozostają w danej warstwie sieci.
+
+Przyjmuje się, że sztuczna sieć neuronowa składająca się z większej ilości niż trzy warstwy może zostać nazwana również algorytmem uczenia głębokiego.
+
+### 1.3 Implementacja
+
+Do implementacji opisanej wyżej sieci neuronowej wykorzystano bibliotekę Tensorflow w wersji 2.4.1 opartą na języku Python 3.8.10. Komponenty fizyczne tj. karty graficzne - użyte do treningu modelu predykcyjnego - udostępnione zostały przez Katedrę Architektury Systemów Komputerowych. Model użytej karty graficznej to NVIDIA A40.
 # Załączniki
 
 _{wszelkie dokumenty nie dające się wkomponować w prosty sposób w tekst, należy dołączyć w osobnych plikach, a ich spis przedstawić w formie tabeli, przykładowo:}_
