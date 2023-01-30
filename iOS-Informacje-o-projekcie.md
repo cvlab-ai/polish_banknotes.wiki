@@ -112,12 +112,16 @@ Celem dokumentu jest uporządkowanie podstawowych informacji o projekcie, wykona
 
  # Cel i założenia projektu
 
-{zakres projektu, główne założenia, główne wymagania, elementy składowe produktu, wstępnie planowany zakres prac, inne wg uznania opiekuna)
-
  ## Cel projektu
+
+Celem projektu jest rozwój aplikacji mobilnej dla osób niewidomych, która umożliwi rozpoznawanie w czasie rzeczywistym polskich banknotów, na podstawie obrazu z kamery
 
  ## Założenia projektu
 
+- Rozbudowa zbioru danych (filmów polskich banknotów)
+- Budowa, trening i testy sieci neuronowych do detekcji i/lub klasyfikacji obrazów banknotów
+- Implementacja aplikacji mobilnej na system IOS przystosowanej do wykorzystania przez osoby niewidome oraz niedowidzące, umożliwiającej uruchomienie wytworzonych sieci neuronowych w czasie rzeczywistym
+- Publikacja zbioru danych oraz kodu jako projekt open-source
  ### Tytuł podpunktu
 
 {wpisać właściwe dla projektu}
