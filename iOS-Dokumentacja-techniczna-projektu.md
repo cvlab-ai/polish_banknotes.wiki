@@ -114,6 +114,10 @@ _{wyjaśnienie używanych w dokumencie pojęć i skrótów, oznaczenia używane 
         <td>Tensorflow</td>
         <td>biblioteka programistyczna napisana przez Google Brain Team. Wykorzystywana jest w uczeniu maszynowym i głębokich sieciach neuronowych.</td>
     </tr>
+    <tr>
+        <td>framework</td>
+        <td>jest to szkielet do budowy aplikacji, który dostarcza niezbędne biblioteki i komponenty oraz definiuje strukturę i działanie danej aplikacji.</td>
+    </tr>
 </table>
 
 # Dokumentacja techniczna projektu
@@ -122,7 +126,7 @@ _{o zakresie dokumentacji decyduje opiekun, tu należy zacząć opis rozwiązani
 
 ## 1. Sieć neuronowa
 
-W celu rozpoznawania banknotów za pomocą kamery, użyto model sieci neuronowej.
+W celu rozpoznawania banknotów za pomocą kamery użyto model sieci neuronowej.
 
 ### 1.1 Głębokie uczenie
 
@@ -136,7 +140,24 @@ Przyjmuje się, że sztuczna sieć neuronowa składająca się z większej iloś
 
 ### 1.3 Implementacja
 
-Do implementacji opisanej wyżej sieci neuronowej wykorzystano bibliotekę Tensorflow w wersji 2.4.1 opartą na języku Python 3.8.10. Komponenty fizyczne tj. karty graficzne - użyte do treningu modelu predykcyjnego - udostępnione zostały przez Katedrę Architektury Systemów Komputerowych. Model użytej karty graficznej to NVIDIA A40.
+Do implementacji opisanej wyżej sieci neuronowej wykorzystano bibliotekę TensorFlow w wersji 2.4.1 opartą na języku Python 3.8.10. Komponenty fizyczne tj. karty graficzne — użyte do treningu modelu predykcyjnego — udostępnione zostały przez Katedrę Architektury Systemów Komputerowych. Model użytej karty graficznej to NVIDIA A40.
+
+## 2. Aplikacja mobilna
+
+Aplikację mobilną na urządzenia z systemem iOS wytworzono w języku Swift, przy użyciu framework'a SwiftUI.
+
+### 2.1 Architektura aplikacji
+
+Jako architekturę aplikacji wybrano architekturę MV (Model-View). Wzorzec MV(Model-View) jest popularnym wzorcem projektowym w tworzeniu oprogramowania, który oddziela dane i stan aplikacji (Model) od jej prezentacji (Widok). Model przechowuje dane aplikacji, a Widok je wyświetla. Widok aktualizuje model, gdy pojawiają się interakcje użytkownika, a model aktualizuje widok, gdy zmieniają się dane. Takie rozdzielenie problemów poprawia czytelność kodu, łatwość utrzymania i testowania.
+
+### 2.2 Podstawowe funkcjonalności aplikacji
+
+Aplikacja przechwytuje klatki z tylnej domyślnej kamery, które są następnie wyświetlane na ekranie urządzenia mobilnego. Dla każdej klatki przeprowadzana jest klasyfikacja, która aktualizuje widok aplikacji. Aplikacja wspiera VoiceOver, czyli czytnik ekranu od firmy Apple dostępny na każdym urządzeniu od firmy Apple.
+
+### 2.3 Deweloperskie funkcjonalności aplikacji
+
+Dla łatwiejszego rozwijania i testowania aplikacji został zaimplementowany tryb deweloperski aplikacji. Tryb ten pozwala na dokładniejszą analizę działania modelu, pokazując trzy najbardziej prawdopodobne klasy wraz z procentem pewności. Dodatkowo możliwe jest podmienianie modelu w czasie działania aplikacji, dzięki czemu zmieniając model, nie trzeba budować aplikacji od nowa. 
+
 # Załączniki
 
 _{wszelkie dokumenty nie dające się wkomponować w prosty sposób w tekst, należy dołączyć w osobnych plikach, a ich spis przedstawić w formie tabeli, przykładowo:}_
