@@ -52,11 +52,11 @@ Politechnika Gdańska
         <td>28.01.2023</td>
     </tr>
     <tr>
-        <td>{wersja} </td>
-        <td>{opis np. dodanie etapu C} </td>
-        <td>{np. pkt 2, 2.3} </td>
-        <td>{nazwisko, imię} </td>
-        <td>{data zmiany}</td>
+        <td>1.01</td>
+        <td>Dodanie opisów</td>
+        <td>Całość</td>
+        <td>Dajczak Jakub</td>
+        <td>30.01.2023</td>
     </tr>
 </table>
 
