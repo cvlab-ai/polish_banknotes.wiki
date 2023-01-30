@@ -133,7 +133,6 @@ Celem projektu jest rozwój aplikacji mobilnej dla osób niewidomych, która umo
 {w tym punkcie należy wypełnić tabelkę określającą role poszczególnych osób w realizacji projektu oraz podać kontaktowy adres e-mailowy do każdej z osób}
 
 Tabela 3.1. Członkowie zespołu projektowego
-
 <table>
     <tr>
         <td>Lp.</td>
@@ -239,32 +238,8 @@ Zapewnienie jakości w projekcie odbywa się przez:
 
 # Analiza ryzyka i zarządzanie ryzykiem w projekcie
 
-{W tym punkcie należy opisać, w jaki sposób będzie się odbywać zarządzanie ryzykiem w projekcie. To znaczy należy zastanowić się i opisać, jakie są potencjalne ryzyka np. wyjazd członka zespołu projektowego na program Erasmus, pojawienie się konkurencyjnego rozwiązania na rynku, kłopoty z komunikacją z klientem, opóźnienia w zakupach itp. A następnie spróbować opisać, jak temu przeciwdziałać i jak sobie radzić w przypadku wystąpienia ryzyka. Można to zrobić w formie tabelki; w tabeli podano przykład.
 
-Czynniki ryzyka identyfikuje się na podstawie kwestionariuszy lub list ryzyk. Zazwyczaj identyfikacja czynników ryzyka jest oparta na intuicji. Należy wskazać te czynniki ryzyka, które wydają się Państwu najistotniejsze. Opis ryzyka należy przedstawić za pomocą szablonu znajdującego się poniżej.
-
-Dla zidentyfikowanych czynników należy przygotować strategię zarządzania ryzykiem. Możliwe sposoby zarządzania:
-
-* unikanie – nie podejmujemy się wykonania projektu;
-
-* minimalizowanie/zapobieganie - wpływanie na czynniki wywołujące ryzyko;
-
-* minimalizacja skutków – wpływanie na zmniejszenie konsekwencji wystąpienia ryzyka;
-
-* delegowanie ryzyka – np. ubezpieczenie, przerzucenie odpowiedzialności na klienta itp.;
-
-* plany awaryjne – plany na wypadek zmaterializowania się ryzyka;
-
-* śledzenie – można przyjąć, że któreś z ryzyk tylko śledzimy, jeżeli przygotowanie planów awaryjnych jest np. zbyt pracochłonne;
-
-* ignorowanie – żeby przyjąć strategię ignorowania, musimy być prawie pewni, że dane zjawisko się nie zmaterializuje, bo prawdopodobieństwo jego wystąpienia jest bardzo małe.
-
-Proszę pamiętać, że wybrana strategia zarządzania ryzykiem może być odmienna dla każdego z ryzyk. Jednak każda strategia powinna mieć swoje uzasadnienie.
-
-Aby wykonać zadanie poprawnie, należy zastanowić się, jakie ryzyka są związane z wybranym tematem projektu grupowego}.
-
-Tabela 4.1. Członkowie zespołu projektowego
-
+Tabela 4.1. Ryzyka w projekcie
 <table>
     <tr>
         <td>Lp.</td>
@@ -275,16 +250,47 @@ Tabela 4.1. Członkowie zespołu projektowego
     </tr>
     <tr>
         <td>1.</td>
-        <td>Wyjazd członka zespołu</td>
-        <td>50,00%</td>
-        <td>Brak jednego ogniwa w projekcie. Brak dostępu do dokumentacji/ oprogramowania wytworzonej przez tą osobę.</td>
-        <td>Należy przeorganizować pracę zespołu.  W związku z tym ryzykiem trzeba zadbać o odpowiednie archiwizowanie wykonanych części projektu w miejscu dostępnym dla wszystkich członków zespołu oraz przechowywanie wytworzonej dokumentacji projektu w formie edytowalnej w ustalonym miejscu.</td>
+        <td>Niedotrenowanie sieci neuronowej odpowiedzialnej za rozpoznawanie banknotów na zdjęciach</td>
+        <td>10%</td>
+        <td>Wysoki współczynnik niepewności przy rozpoznawaniu banknotu; Wysoki wskaźnik błędu w procesie rozpoznawania banknotów</td>
+        <td>Ponowne uczenie sieci na nowy/zmodyfikowanym zbiorze danych. Jeśli pomimo zmian w zbiorze uczącym problem nadal występuje, należy zastanowić się nad sposobem gromadzenia danych uczących. Alternatywnie można zastanowić się nad zmianą parametrów wejściowych o które opieramy naszą sieć neuronową</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
-        <td></td>
+        <td>2.</td>
+        <td>Przetrenowanie sieci neuronowej odpowiedzialnej za rozpoznawanie banknotów na zdjęciach</td>
+        <td>10%</td>
+        <td>Wysoki współczynnik poprawnego rozpoznania banknotu na zdjęciach z grupy uczącej oraz niski/średni współczynnik poprawnego rozpoznania banknotu na zdjęciach z innych źródeł</td>
+        <td>Ponowne uczenie sieci na nowy/zmodyfikowanym zbiorze danych. Przygotowanie bardziej zróżnicowanego zbioru danych uczących. Alternatywnie można zastanowić się nad zmianą parametrów wejściowych o które opieramy naszą sieć neuronową
+</td>
+    </tr>
+    <tr>
+        <td>3.</td>
+        <td>Niedotrzymanie terminu oddania etapu projektu</td>
+        <td>20%</td>
+        <td>Nakładanie się prac dwóch etapów projektu</td>
+        <td>Ustalenie z opiekunem projektu nowych terminów oddania poszczególnych etapów</td>
+    </tr>
+    <tr>
+        <td>4.</td>
+        <td>Nieznany błąd krytyczny aplikacji</td>
+        <td>5%</td>
+        <td>Aplikacja nie działa poprawnie z   nieznanego nam powodu. Nie posiadamy wiedzy potrzebnej, aby ją naprawić</td>
+        <td>Eskalacja problemu do opiekuna projektu; Konsultacje z doświadczonym deweloperem IOS</td>
+    </tr>
+    <tr>
+        <td>5.</td>
+        <td>Niska intuicyjność użytkowania aplikacji</td>
+        <td>15%</td>
+        <td>Użytkownicy nie znają funkcji dostępnych w aplikacji, mają problemy z użytkowaniem aplikacji</td>
+        <td>Eskalacja problemu do opiekuna projektu; Konsultacje z doświadczonym Analitykiem Biznesowym lub Managerem Projektu w celu lepszego poznania potrzeb klienta. Alternatywnie: zebranie feedbacku od użytkowników aplikacji. 
+Na podstawie zebranej wiedzy należy dostosować funkcje w systemie do potrzeb klienta
+</td>
+    </tr>
+    <tr>
+        <td>6.</td>
+        <td>Problemy w kontakcie z klientem</td>
+        <td>20%</td>
+        <td>Brak zaangażowania klienta w proces tworzenia aplikacji. Odpowiedzi klienta na zadane pytania pojawiają się z dużym opóźnieniem</td>
+        <td>Eskalacja problemu do opiekuna projektu; Ustalenie wspólnego terminarza spotkań, w trakcie których będziemy mogli zadać klientowi pytania; Ustalenie kanałów komunikacji z klientem</td>
     </tr>
 </table>
