@@ -27,7 +27,7 @@ Politechnika Gdańska
         <td>Data pierwszego sporządzenia: 28.01.2023 </td>
     </tr>
     <tr>
-        <td>Data ostatniej aktualizacji: 28.01.2023 </td>
+        <td>Data ostatniej aktualizacji: 30.01.2023 </td>
     </tr>
     <tr>
         <td>Semestr realizacji Projektu grupowego: 1</td>
@@ -83,11 +83,14 @@ Politechnika Gdańska
 
         3. [Budowa i trening sieci neuronowych](#budowa-i-trening-sieci-neuronowych)
 
-        4. [Aplikacja mobilna](#aplikacja-mobilna)
+        4. [Przygotowanie aplikacji mobilnej](#przygotowanie-aplikacji-mobilnej)
 
     3. [Charakterystyka pracy zespołowej](#charakterystyka-pracy-zespołowej)
 
     4. [Osiągnięte wyniki](#osiągnięte-wyniki)
+
+        1. [Sieć neuronowa](#sieć-neuronowa)
+        2. [Aplikacja mobilna](#aplikacja-mobilna)
 
     5. [Rozbieżności i zmiany w realizacji projektu](#rozbieżności-i-zmiany-w-realizacji-projektu)
 
@@ -168,7 +171,9 @@ Następnym etapem było wykonywanie zdjęć/filmów, na które przeznaczyliśmy 
 
 Do implementacji sieci neuronowej wykorzystano bibliotekę Tensorflow w wersji 2.4.1 opartą na języku Python 3.8.10. Komponenty fizyczne tj. karty graficzne - użyte do treningu modelu predykcyjnego - udostępnione zostały przez Katedrę Architektury Systemów Komputerowych. Model użytej karty graficznej to NVIDIA A40.
 
-### Aplikacja mobilna
+### Przygotowanie aplikacji mobilnej
+
+# TODO
 
 ## Charakterystyka pracy zespołowej
 
@@ -176,18 +181,16 @@ _ **{tu należy rzeczowo wskazać, kto co wykonywał, w jaki sposób kierowano p
 
 Każda osoba w naszym zespole miała swoją rolę oraz zadania, za które była odpowiedzialna.
 
-# tu wstaw ludzi z rolami
+|Członek zespołu|Rola|
+|---|---|
+|Jakub Dajczak|Kierownik zespołu|
 
-Zadania przypisywaliśmy z wykorzystaniem systemu GitHub i wbudowanej w platformę funkcji projektu. Każdy z członków miał taką możliwość.
+Zadania przypisywaliśmy z wykorzystaniem systemu GitHub i wbudowanej w platformę funkcji projektu. Każdy z członków miał możliwość ich podglądu oraz edycji. Plan zadań ustalał kierownik z klientem/opiekunem projektu. Spotkania odbywały się co 2 tygodnie(kiedy była taka możliwość). Trwały w okolicach 40-60 min. Omawiany był na nich dotychczasowy progres, wykonane zadania i przyszłe cele. Kierownik przygotowywał podsumowanie dotyczące tego spotkania i udostępniał je na serwisie GitHub korzystając z funkcji dyskusji.
 
 Kierownik utworzył na serwisie GitHub specjalną Wiki na której, możliwe jest wspólne edytowanie plików potrzebnych do przygotowania na koniec semestru.
 Dokumentacja powstała z pomocą wszystkich członków zespołu.
 
-Spotkania z opiekunem projektu/klientem odbywały się co 2 tygodnie(kiedy była taka możliwość). Trwały w okolicach 40-60 min. Omawialiśmy na nich dotychczasowy progres, wykonane zadania i przyszłe cele. Kierownik podsumowanie dotyczące tego spotkania i udostępniał je na serwisie GitHub.
-
-Podczas sprzątania i analizy danych z poprzednich lat, wraz z zespołem, który realizował aplikację na system Android, podzieliliśmy się po jednej osobie na banknot.
-
-W naszym zespole to był następujący podział
+Podczas sprzątania i analizy danych z poprzednich lat, wraz z zespołem, który realizował aplikację na system Android, podzieliliśmy się po jednej osobie na banknot. W naszym zespole to był następujący podział
 |Członek zespołu|Banknot|
 |---|---|
 |Jakub Dajczak|None|
@@ -195,12 +198,11 @@ W naszym zespole to był następujący podział
 |Stanisław Smykowski|50|
 |Mateusz Sowiński|500|
 
-Za treningi sieci odpowiedzialny był Anton Delinac, pliki z serwisu OneDrive przesłał na serwer Jakub Dajczak.
+Do treningu sieci korzystaliśmy z serwera DGX station udostępnionego nam przez Katedrę Inżynierii Biomedycznej. Za treningi sieci odpowiedzialny był Anton Delinac, pliki z serwisu OneDrive przesłał na serwer Jakub Dajczak.
+
 Za aplikację mobilną odpowiedzialny był Miłosz Chojnacki.
 
 ## Osiągnięte wyniki
-
-_{tu należy rzeczowo opisać produkt pracy zespołu}_
 
 ### Sieć neuronowa
 
