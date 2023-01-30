@@ -172,7 +172,30 @@ Następnym etapem było wykonywanie zdjęć/filmów, na które przeznaczyliśmy 
 
 _ **{tu należy rzeczowo wskazać, kto co wykonywał, w jaki sposób kierowano projektem, jak przydzielano zadania, wskazać wkład poszczególnych osób w proces tworzenia produktu, dokumentowania, obsługi systemu SPG, współpracy z klientem, opiekunem itp.; należy wykazać jak realizowano pracę zespołową, może być tabela}** _
 
-Wraz z zespołem odpowiedzialnym za aplikację na Androida
+Każda osoba w naszym zespole miała swoją rolę oraz zadania, za które była odpowiedzialna.
+
+# tu wstaw ludzi z rolami
+
+Zadania przypisywaliśmy z wykorzystaniem systemu GitHub i wbudowanej w platformę funkcji projektu. Każdy z członków miał taką możliwość.
+
+Kierownik utworzył na serwisie GitHub specjalną Wiki na której, możliwe jest wspólne edytowanie plików potrzebnych do przygotowania na koniec semestru.
+Dokumentacja powstała z pomocą wszystkich członków zespołu.
+
+Spotkania z opiekunem projektu/klientem odbywały się co 2 tygodnie(kiedy była taka możliwość). Trwały w okolicach 40-60 min. Omawialiśmy na nich dotychczasowy progres, wykonane zadania i przyszłe cele. Kierownik podsumowanie dotyczące tego spotkania i udostępniał je na serwisie GitHub.
+
+Podczas sprzątania i analizy danych z poprzednich lat, wraz z zespołem, który realizował aplikację na system Android, podzieliliśmy się po jednej osobie na banknot.
+
+W naszym zespole to był następujący podział
+|Członek zespołu|Banknot|
+|---|---|
+|Jakub Dajczak|None|
+|Anton Delinac|100|
+|Stanisław Smykowski|50|
+|Mateusz Sowiński|500|
+
+
+
+
 
 ## Osiągnięte wyniki
 
