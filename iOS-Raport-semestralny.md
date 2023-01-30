@@ -131,6 +131,8 @@ GitHub - hostingowy serwis internetowy przeznaczony do projektów programistyczn
 
 OneDrive - wirtualny dysk autorstwa Microsoft.
 
+App Store – platforma dystrybucji cyfrowej z aplikacjami dla iPada, iPhone'a oraz iPoda touch, stworzona przez Apple Inc.
+
 _{wyjaśnienie używanych w dokumencie pojęć i skrótów, oznaczenia używane wewnątrz dokumentu np. oznaczenia wymagań}_
 
 # Rezultaty projektu
@@ -214,11 +216,15 @@ Problematycznym okazał się czas i pogodzenie zadań wraz z rosnącą liczbą z
 
 ## Postanowienia
 
+Na drugi semestr planujemy przygotować finalną aplikację mobilną, z pomocą finansową udostępnić ją w sklepie App Store. Sieć neuronową, którą przygotowujemy, chcemy doszkolić i wybrać najlepszą pomiędzy dwoma zespołami (Android i iOS). Chcemy również przeprowadzić testy z potencjalnymi użytkownikami.
+
 _{jeśli ustalenia z opiekunem wymagają jakichś zmian w stosunku do pierwotnych założeń projektu, to należy je opisać w kontekście prac planowanych w II semestrze}_
 
 ## Plany na kolejny semestr prac
 
-_{należy wskazać, jakie główne prace/kierunku rozwoju projektu są przewidywane do wykonania w II semestrze Projektu grupowego}_
+* Wypuszczenie aplikacji do sklepu
+* Wybranie najlepszej sieci neuronowej
+* Testy z użytkownikami
 
 # Załączniki
 
