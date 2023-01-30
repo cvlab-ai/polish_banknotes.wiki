@@ -206,7 +206,25 @@ Tabela 3.2. Osoby pełniące nadzór nad projektem
 
 1. spotkań studentów z opiekunem projektu – studenci z opiekunem powinni zaplanować oraz opisać metody i formy współpracy wraz ze wstępnym harmonogramem spotkań. W tym punkcie należy opisać również, w jaki sposób opiekun będzie otrzymywał informację o postępach w projekcie
 2. współpracy zespołu z klientem - studenci powinni opisać, w jaki sposób planują współpracować z klientem (zwłaszcza, jeśli jest to klient zewnętrzny)
-3. spotkań między studentami - studenci powinni ustalić i opisać, w jaki sposób będą się ze sobą komunikować, jak zorganizują przekazywanie sobie fragmentów projektów (np. wytworzonego oprogramowania), kto będzie koordynował pracę, w jaki sposób będzie przekazywana informacja o ewentualnych problemach, jaka będzie procedura tworzenia i weryfikacji dokumentacji, wersjonowania, kto będzie odpowiedzialny za komunikację z opiekunem oraz klientem projektu, w jaki sposób będzie zorganizowana archiwizacja projektu}
+3. Kanały komunikacji:
+    - Serwer Discord - chat, kanał głosowy
+    - GitHub - repozytorium kodu, dokumentacja (wiki), zadania (issues)
+    - Messanger - chat, kanał głosowy
+4. Proces wytwarzania oprogramowania:
+    - Stworzenie zadania (issue) na GitHub
+    - Stworzenie odgałęzienia (branch) od głównej gałęzi (master branch)
+    - Stworzenie kodu/dokumentacji/zbioru danych
+    - Wystawienie prośby o przyłączenie zmian (pull request) do głównej gałęzi (master branch)
+    - Weryfikacja poprawności wprowadzonych zmian przez Lidera projektu (Jakub Dajczak)
+    - Ewentualne poprawki i ponowna weryfikacja poprawności
+    - Przyłączenie zmian (merge) do głównej gałęzi (master branch)
+5. Zadania Lidera projektu:
+    - Kontakt z opiekunem projektu
+    - Kontakt z klientem
+    - Koordynacja przebiegu prac
+    - Weryfikacja poprawności wprowadzonych zmian
+    - Rozwiązywanie zaistniałych konfliktów
+    - Wsparcie swoją wiedzą innych członków zespołu
 
  ## Zarządzanie jakością w projekcie
 
