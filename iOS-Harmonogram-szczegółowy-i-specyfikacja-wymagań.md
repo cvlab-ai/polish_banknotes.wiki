@@ -61,8 +61,6 @@ Politechnika Gdańska
 
 </table>
 
-{UWAGA: w II semestrze dokumentacja może być rozszerzeniem dokumentacji z semestru I (nowa wersja dokumentu), może być też nowym plikiem}
-
 # **Spis treści**
 1. [Wprowadzenie - o dokumencie](#wprowadzenie---o-dokumencie)
 
