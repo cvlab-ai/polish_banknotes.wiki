@@ -273,13 +273,28 @@ _Tabela. 3.1. Specyfikacja opracowanych dokumentów w 1 semestrze_
         <td>Nazwa pliku umieszczonego w SPG</td>
     </tr>
     <tr>
-        <td></td>
-        <td></td>
+        <td>1</td>
+        <td>Informacje o projekcie</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Dokumentacja techniczna projektu</td>
         <td></td>
     </tr>
     <tr>
+        <td>3</td>
+        <td>Harmonogram szczegółowy i specyfikacja wymagań</td>
         <td></td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Plakat informacyjny projektu grupowego</td>
         <td></td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Raport semestralny</td>
         <td></td>
     </tr>
 </table>
