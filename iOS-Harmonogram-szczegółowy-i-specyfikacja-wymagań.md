@@ -51,6 +51,14 @@ Politechnika Gdańska
         <td>Stanisław Smykowski</td>
         <td>30.01.2023</td>
     </tr>
+    <tr>
+        <td>1.01 </td>
+        <td>poprawki estetyczne</td>
+        <td>Opis zadań planowanych do realizacji ze wskazaniem osób odpowiedzialnych</td>
+        <td>Stanisław Smykowski</td>
+        <td>30.01.2023</td>
+    </tr>
+
 </table>
 
 {UWAGA: w II semestrze dokumentacja może być rozszerzeniem dokumentacji z semestru I (nowa wersja dokumentu), może być też nowym plikiem}
