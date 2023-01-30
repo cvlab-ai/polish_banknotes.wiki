@@ -176,22 +176,22 @@ Tabela 3.2. Osoby pełniące nadzór nad projektem
 <table>
     <tr>
         <td>Nazwa katedry</td>
-        <td colspan=2>Wpisać nazwę katedry, w której jest realizowany projekt</td>
+        <td colspan=2>Katedra Architektury Systemów Komputerowych</td>
     </tr>
     <tr>
         <td>Opiekun</td>
-        <td>Wpisać imię i nazwisko opiekuna projektu</td>
-        <td>e-mail:</td>
+        <td>mgr inż. Jan Cychnerski</td>
+        <td>e-mail: jan.cychnerski@pg.edu.pl</td>
     </tr>
     <tr>
         <td>Klient (osoba reprezentująca klienta)</td>
-        <td>Wpisać imię i nazwisko klienta</td>
-        <td>e-mail:</td>
+        <td>mgr inż. Jan Cychnerski</td>
+        <td>e-mail: jan.cychnerski@pg.edu.pl</td>
     </tr>
     <tr>
         <td>Koordynator katedralny</td>
-        <td>Wpisać imię i nazwisko koordynatora katedralnego (ustalić z opiekunem)</td>
-        <td>e-mail:</td>
+        <td>dr inż. Jarosław Kuchta</td>
+        <td>e-mail: jarkucht@pg.edu.pl</td>
     </tr>
     <tr>
         <td>Koordynator wydziałowy</td>
