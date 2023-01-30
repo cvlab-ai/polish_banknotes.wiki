@@ -171,7 +171,7 @@ Następnym etapem było wykonywanie zdjęć/filmów, na które przeznaczyliśmy 
 
 ### Budowa i trening sieci neuronowych
 
-Do treningu sieci korzystaliśmy z serwera DGX station udostępnionego nam przez Katedrę Inżynierii Biomedycznej. Do implementacji sieci neuronowej wykorzystano bibliotekę Tensorflow w wersji 2.4.1 opartą na języku Python 3.8.10. Komponenty fizyczne tj. karty graficzne - użyte do treningu modelu predykcyjnego - udostępnione zostały przez Katedrę Architektury Systemów Komputerowych. Model użytej karty graficznej to NVIDIA A40.
+Do treningu sieci korzystaliśmy z serwera DGX station udostępnionego nam przez Katedrę Inżynierii Biomedycznej. Do implementacji sieci neuronowej wykorzystano bibliotekę Tensorflow w wersji 2.4.1 opartą na języku Python 3.8.10. Komponenty fizyczne tj. model karty graficznej - użytej do treningu modelu predykcyjnego to NVIDIA A40.
 
 ### Przygotowanie aplikacji mobilnej
 
