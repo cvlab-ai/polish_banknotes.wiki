@@ -192,21 +192,27 @@ Główne zadania: wykonanie treningów na udostępnionych serwerach uczelnianych
 
 ### implementacja aplikacji
 Osoba odpowiedzialna: Miłosz Chojnacki
+
 Wykonawca: Miłosz Chojnacki
 ### wstępne testowanie spełnienia wymagań interfaceu
 Osoba odpowiedzialna: Miłosz Chojnacki
+
 Wykonawca: Miłosz Chojnacki, Anton Delinac
 ### uporządkowanie starych danych
 Osoba odpowiedzialna: Jakub Dajczak
+
 Wykonawca: Jakub Dajczak, Stanisław Smykowski, Anton Delinac, Mateusz Sowiński
 ### dodanie potrzebnych zdjęć
 Osoba odpowiedzialna: Jakub Dajczak
+
 Wykonawca: Jakub Dajczak, Stanisław Smykowski, Anton Delinac, Mateusz Sowiński
 ### wykonanie treningów
 Osoba odpowiedzialna: Anton Delinac
+
 Wykonawca: Jakub Dajczak, Anton Delinac
 ### Ocena jakości wytrenowanej sieci
 Osoba odpowiedzialna: Anton Delinac
+
 Wykonawca: Anton Delinac
 
 # Wymagania dla produktu i kryteria akceptacji
