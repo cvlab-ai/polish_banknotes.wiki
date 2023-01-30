@@ -7,30 +7,30 @@ Politechnika Gdańska
 
 <table>
     <tr>
-        <td><b>Nazwa i akronim projektu:</b> {nazwa projektu, np: System zabezpieczenia portu przed zagrożeniami terrorystycznymi - SZP}</td>
-        <td colspan=2><b>Zleceniodawca:</b> {nazwa/nazwisko klienta}</td>
+        <td><b>Nazwa i akronim projektu:</b> Aplikacja iOS wykorzystująca głębokie sieci neuronowe do rozpoznawania polskich banknotów dla osób niewidomych</td>
+        <td colspan=2><b>Zleceniodawca:</b> mgr inż. Jan Cychnerski</td>
     </tr>
     <tr>
-        <td><b>Numer zlecenia:</b> {numer zespołu projektowego w ramach Projektu grupowego wg systemu SPG, np. 13@KSSR'2022}</td>
-        <td><b>Kierownik projektu:</b> {kierownik zespołu projektowego}</td>
-        <td><b>Opiekun projektu:</b> {opiekun projektu }</td>
+        <td><b>Numer zlecenia:</b> 27@KASK'2023</td>
+        <td><b>Kierownik projektu:</b> Jakub Dajczak</td>
+        <td><b>Opiekun projektu:</b> mgr inż. Jan Cychnerski</td>
     </tr>
 </table>
 
 <table>
     <tr>
         <td>Nazwa / kod dokumentu: Harmonogram szczegółowy i specyfikacja wymagań – HSiSW</td>
-        <td>Nr wersji:  {wersja dokumentu np. 1.00} </td>
+        <td>Nr wersji: 1.00</td>
     </tr>
     <tr>
-        <td rowspan=3>Odpowiedzialny za dokument: {nazwisko, imię} </td>
-        <td>Data pierwszego sporządzenia:  {data wykonania pierwszej wersji dokumentu} </td>
+        <td rowspan=3>Odpowiedzialny za dokument: Stanisław Smykowski </td>
+        <td>Data pierwszego sporządzenia:  30.01.2023 </td>
     </tr>
     <tr>
-        <td>Data ostatniej aktualizacji:  {data wykonania aktualnej wersji dokumentu} </td>
+        <td>Data ostatniej aktualizacji: 30.01.2023</td>
     </tr>
     <tr>
-        <td>Semestr realizacji Projektu grupowego: {wpisać 1 lub 2}</td>
+        <td>Semestr realizacji Projektu grupowego: 1</td>
     </tr>
 </table>
 
