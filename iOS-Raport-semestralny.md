@@ -182,11 +182,9 @@ Do treningu sieci korzystaliśmy z serwera DGX station udostępnionego nam przez
 
 ### Przygotowanie aplikacji mobilnej
 
-# TODO
+Jako architekturę aplikacji wybrano architekturę MV (Model-View). Wzorzec MV(Model-View) jest popularnym wzorcem projektowym w tworzeniu oprogramowania, który oddziela dane i stan aplikacji (Model) od jej prezentacji (Widok). Model przechowuje dane aplikacji, a Widok je wyświetla. Widok aktualizuje model, gdy pojawiają się interakcje użytkownika, a model aktualizuje widok, gdy zmieniają się dane. Takie rozdzielenie problemów poprawia czytelność kodu, łatwość utrzymania i testowania.
 
 ## Charakterystyka pracy zespołowej
-
-_ **{tu należy rzeczowo wskazać, kto co wykonywał, w jaki sposób kierowano projektem, jak przydzielano zadania, wskazać wkład poszczególnych osób w proces tworzenia produktu, dokumentowania, obsługi systemu SPG, współpracy z klientem, opiekunem itp.; należy wykazać jak realizowano pracę zespołową, może być tabela}** _
 
 Każda osoba w naszym zespole miała swoją rolę oraz zadania, za które była odpowiedzialna.
 <table>
@@ -247,11 +245,11 @@ Podczas sprzątania i analizy danych z poprzednich lat, wraz z zespołem, który
 
 ### Sieć neuronowa
 
-# TODO
+Wyniki sieci nie robią wrażenia, jednak pozostaje cały semestr na szkolenie tej sieci.
 
 ### Aplikacja mobilna
 
-# TODO
+Działa, implementuje część wytycznych skierowwanych do osób niewidomych.
 
 ## Rozbieżności i zmiany w realizacji projektu
 
@@ -269,8 +267,6 @@ Na drugi semestr planujemy przygotować finalną aplikację mobilną, z pomocą 
 
 # Załączniki
 
-_{aktualne wersje dokumentów wypracowanych w trakcie realizacji projektu, włącznie z wyszczególnioną aktualną wersją raportu semestralnego}_
-
 _Tabela. 3.1. Specyfikacja opracowanych dokumentów w 1 semestrze_
 
 <table>
@@ -282,7 +278,7 @@ _Tabela. 3.1. Specyfikacja opracowanych dokumentów w 1 semestrze_
     <tr>
         <td>1</td>
         <td>Informacje o projekcie</td>
-        <td> </td>
+        <td></td>
     </tr>
     <tr>
         <td>2</td>
