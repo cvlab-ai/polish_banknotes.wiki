@@ -20,7 +20,7 @@ Politechnika Gdańska
 <table>
     <tr>
         <td>Nazwa / kod dokumentu: Raport semestralny – RS</td>
-        <td>Nr wersji:  1.00 </td>
+        <td>Nr wersji:  1.02</td>
     </tr>
     <tr>
         <td rowspan=3>Odpowiedzialny za dokument: Dajczak Jakub </td>
@@ -56,6 +56,13 @@ Politechnika Gdańska
         <td>Dodanie opisów</td>
         <td>Całość</td>
         <td>Dajczak Jakub</td>
+        <td>30.01.2023</td>
+    </tr>
+    <tr>
+        <td>1.02</td>
+        <td>Dodanie dokumentów do tabeli</td>
+        <td>załączniki</td>
+        <td>Stanisław Smykowski</td>
         <td>30.01.2023</td>
     </tr>
 </table>
@@ -290,7 +297,7 @@ _Tabela. 3.1. Specyfikacja opracowanych dokumentów w 1 semestrze_
     <tr>
         <td>4</td>
         <td>Plakat informacyjny projektu grupowego</td>
-        <td></td>
+        <td>PG_WETI_Plakat.pdf</td>
     </tr>
     <tr>
         <td>4</td>
