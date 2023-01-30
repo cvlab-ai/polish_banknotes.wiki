@@ -20,7 +20,7 @@ Politechnika Gdańska
 <table>
     <tr>
         <td>Nazwa / kod dokumentu: Harmonogram szczegółowy i specyfikacja wymagań – HSiSW</td>
-        <td>Nr wersji: 1.00</td>
+        <td>Nr wersji: 1.01</td>
     </tr>
     <tr>
         <td rowspan=3>Odpowiedzialny za dokument: Stanisław Smykowski </td>
