@@ -118,13 +118,11 @@ iOS – system operacyjny Apple Inc. dla urządzeń mobilnych iPhone, iPod touch
 
 sieć neuronowa - statystyczny model obliczeniowy stosowany w uczeniu maszynowym.
 
-open-source - rodzaj oprogramowania komputerowego, w którym kod źródłowy jest wydawany na podstawie licencji, na mocy której właściciel praw autorskich przyznaje użytkownikom prawa do badania, zmiany i rozpowszechniania oprogramowania w ramach licencji wolnego oprogramowania.
-
-GitHub - hostingowy serwis internetowy przeznaczony do projektów programistycznych wykorzystujących system kontroli wersji Git.
-
 OneDrive - wirtualny dysk autorstwa Microsoft.
 
-Interface
+Interface - sposób komunikowania się użytkownika z aplikacją w obydwie strony.
+
+Precision-Recall (PR) Curve - typ testów, które stanowią integralną część trenowania sieci neuronowej. Wyniki przygotowane są zazwyczaj tuż po zakończeniu treningu i pokazują poprawność predykcji dla danych testowych.
 
 # Szczegółowy harmonogram prac zespołu projektowego
 
@@ -215,12 +213,13 @@ Wykonawca: Anton Delinac
 
 ## Ogólny opis planowanego produktu
 
-_{sporządzić ogólną charakterystykę produktu, co to ma być, do czego służy, jakie główne funkcje ma realizować itp.; w semestrze 2 należy zaktualizować informacje, jeśli wystąpiły zmiany}_
+Produktem ma być aplikacja przystosowana dla osób niewidomych i niedowidzących, która ma umożliwiać rozpoznawanie polskich banknotów.
 
 ## Wymagania minimalne dla produktu
 
-_{opisać jakie są minimalne wymagania jakościowe dla produktu, spróbować określić metody zbadania wymagań minimalnych, podać metody weryfikacji; w semestrze II należy zweryfikować i zaktualizować informacje z semestru I, jeśli wystąpiły zmiany}_
+Minimalnymi wymaganiami jest wynik testów dla wytrenowanej sieci na poziomie 95% oraz spełnienie wymagań interfaceu przeznaczonego dla osób niewidomych. Zostanie to sprawdzone za pomocą testów Precision-Recall Curve oraz testów przeprowadzonych przez użytkowników docelowych.
 
 ## Warunki odbioru
 
-_{z punktu widzenia umowy - kiedy uznamy, że projekt zakończył się sukcesem – testy kwalifikacyjne, spełnienie wymagań, (warunki techniczne, prawne, finansowe,... ; w semestrze II należy zweryfikować i zaktualizować informacje z semestru I, jeśli wystąpiły zmiany }_
+Spełnienie 95% opisanych w odpowiednich dokumentach wymagań interfacu dla osób niewidomych.
+Poprawne rozpoznanie 100% banknotów w ciągu maksymalnie 20 sekund na każdy w trakcie testów końcowych.
