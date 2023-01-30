@@ -118,6 +118,8 @@ GitHub - hostingowy serwis internetowy przeznaczony do projektów programistyczn
 
 OneDrive - wirtualny dysk autorstwa Microsoft.
 
+Interface
+
 # Szczegółowy harmonogram prac zespołu projektowego
 
 <table>
@@ -153,11 +155,21 @@ OneDrive - wirtualny dysk autorstwa Microsoft.
 
 ## Opis etapów wytwarzania (prowadzenia projektu)
 
-### Etap 1 (nazwa etapu)
+### Etap 1 (prototyp aplikacji)
+Celem tego etapu jest wykonanie aplikacji umożliwiającej rozpoznawanie elemenetów obrazu dostarczonego z kamery wbudowanej w urządzenie mobilne. Aplikacja ma działać na iOS. Ma ona spełniać wymagania interface-ów dla osób niewidomych i niedowidzących.
 
-_{cele, produkty, kryteria akceptacji, główne zadania itp.}_
+Produktem jest opisana wyżej aplikacja.
 
-### Etap B (nazwa etapu)
+Kryteria akceptacji to niezauważalne opóźnienia w działaniu, spełnianie wymagań dotyczących interface-ów dla osób niewidomych i niedowidzących, korzystanie z natywnych technologi dla danego systemu operacyjnego.
+
+### Etap 2 (zbieranie danych)
+Celem tego etapu jest uporządkowanie danych, które dostaliśmy od poprzednich edycji podobnego projektu oraz rozszerzenie tego zbioru. Należy połączyć dwa zbiory danych, wyeliminować powtarzające się zdjęcia, Dodatkowo należy zapisać utworzone zbiory danych w ustalony przez grupę sposób na dysku One Drive. Należy również oszacować ilość zdjęć w zbiorach danych, które posiadają dane cechy (np.: słabe oświetlenie, prawa/lewa ręka) i dodać do nich takie, których jest mało.
+
+Produktem jest usystematyzowany i zbalansowany zbiór danych do trenowania sieci neueronowej.
+
+Kryteria akceptacji to spełnienie wymagań 
+
+Główne zadania
 
 # Planowany podział zadań i ról w projekcie w zespole projektowym
 
