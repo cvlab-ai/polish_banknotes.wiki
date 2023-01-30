@@ -23,7 +23,7 @@ Politechnika Gdańska
         <td>Nr wersji:  1.00 </td>
     </tr>
     <tr>
-        <td rowspan=3>Odpowiedzialny za dokument: {nazwisko, imię} </td>
+        <td rowspan=3>Odpowiedzialny za dokument: Delinac Anton, Chojnacki Miłosz</td>
         <td>Data pierwszego sporządzenia: 30.01.2023</td>
     </tr>
     <tr>
