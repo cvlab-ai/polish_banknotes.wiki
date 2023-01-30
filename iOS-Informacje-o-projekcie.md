@@ -191,8 +191,6 @@ Tabela 3.2. Osoby pełniące nadzór nad projektem
 
  ## Infrastruktura komunikacyjna
 
-{w tym punkcie należy zaplanować organizacyjne aspekty realizacji projektu; to znaczy, że zespół projektowy, w porozumieniu ze swoim opiekunem, powinien ustalić oraz spisać planowane formy i terminy konsultacji na trzech płaszczyznach:
-
 1. TODO JD spotkań studentów z opiekunem projektu – studenci z opiekunem powinni zaplanować oraz opisać metody i formy współpracy wraz ze wstępnym harmonogramem spotkań. W tym punkcie należy opisać również, w jaki sposób opiekun będzie otrzymywał informację o postępach w projekcie
 2. TODO JD współpracy zespołu z klientem - studenci powinni opisać, w jaki sposób planują współpracować z klientem (zwłaszcza, jeśli jest to klient zewnętrzny)
 3. Kanały komunikacji:
