@@ -68,9 +68,10 @@ Politechnika Gdańska
 
     1. [Opis etapów wytwarzania (prowadzenia projektu)](#opis-etapów-wytwarzania-(prowadzenia-projektu))
 
-        1. [Etap A (nazwa etapu)](#etap-a-nazwa-etapu)
+        1. [Etap 1 (prototyp aplikacji)](#Etap-1-(prototyp-aplikacji))
+        2. [Etap 2 (zbieranie danych)](#Etap-2-(zbieranie-danych))
 
-        2. [Etap B (nazwa etapu)](#etap-b-nazwa-etapu)
+        3. [Etap 3 (prototyp sieci)](#Etap-3-(prototyp-sieci))
 
 3. [Planowany podział zadań i ról w projekcie w zespole projektowym](#planowany-podział-zadań-i-ról-w-projekcie-w-zespole-projektowym)
 
@@ -167,9 +168,18 @@ Celem tego etapu jest uporządkowanie danych, które dostaliśmy od poprzednich 
 
 Produktem jest usystematyzowany i zbalansowany zbiór danych do trenowania sieci neueronowej.
 
-Kryteria akceptacji to spełnienie wymagań 
+Kryteria akceptacji to spełnienie wymagań co do struktury zbioru uczącego ustalonych przez grupę.
 
-Główne zadania
+Główne zadania: przeglądanie gotowych danych, usuwanie duplikatów, dodawanie potrzebnych zdjęć.
+
+### Etap 3 (prototyp sieci)
+Celem tego etapu jest wytworzenie protptypu sieci do rozpoznawania polskich banknotów. Dane potrzebne do treningów przygotowane zostały w poprzednim etapie. Należy wykonać treningi optymalizując hiper-parametry sieci w celu uzyskania jak największego procentu poprawnych predykcji.
+
+Produktem jest prototyp sieci, który można wgrać do aplikacji mobilnej. Sieć może w przyszłości podlegać ulepszeniu wraz z poprawą zbioru danych.
+
+Kryteria akceptacji to minimum 95% skuteczności predykcji dla danych testowych.
+
+Główne zadania: wykopnanie treningów na udostępnionych serwerach uczelnianych. Ocena jakości wytrenowanej sieci.
 
 # Planowany podział zadań i ról w projekcie w zespole projektowym
 
