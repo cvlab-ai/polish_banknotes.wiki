@@ -164,11 +164,15 @@ Następnym etapem było wykonywanie zdjęć/filmów, na które przeznaczyliśmy 
 
 ### Budowa i trening sieci neuronowych
 
+
+
 ### Aplikacja mobilna
 
 ## Charakterystyka pracy zespołowej
 
 _ **{tu należy rzeczowo wskazać, kto co wykonywał, w jaki sposób kierowano projektem, jak przydzielano zadania, wskazać wkład poszczególnych osób w proces tworzenia produktu, dokumentowania, obsługi systemu SPG, współpracy z klientem, opiekunem itp.; należy wykazać jak realizowano pracę zespołową, może być tabela}** _
+
+Wraz z zespołem odpowiedzialnym za aplikację na Androida
 
 ## Osiągnięte wyniki
 
