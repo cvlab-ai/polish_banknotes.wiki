@@ -182,10 +182,44 @@ Do treningu sieci korzystaliśmy z serwera DGX station udostępnionego nam przez
 _ **{tu należy rzeczowo wskazać, kto co wykonywał, w jaki sposób kierowano projektem, jak przydzielano zadania, wskazać wkład poszczególnych osób w proces tworzenia produktu, dokumentowania, obsługi systemu SPG, współpracy z klientem, opiekunem itp.; należy wykazać jak realizowano pracę zespołową, może być tabela}** _
 
 Każda osoba w naszym zespole miała swoją rolę oraz zadania, za które była odpowiedzialna.
-|Członek zespołu|Rola|
-|---|---|
-|Jakub Dajczak|Kierownik zespołu|
-# TODO
+<table>
+    <tr>
+        <td>Lp.</td>
+        <td>Imię i nazwisko członka zespołu</td>
+        <td>Rola w projekcie</td>
+        <td>E-mail kontaktowy</td>
+    </tr>
+    <tr>
+        <td>1.</td>
+        <td>Jakub Dajczak</td>
+        <td>Project leader</td>
+        <td>s184347@student.pg.edu.pl</td>
+    </tr>
+    <tr>
+        <td>2.</td>
+        <td>Anton Delinac</td>
+        <td>Machine Learning Developer</td>
+        <td>s184673@student.pg.edu.pl</td>
+    </tr>
+    <tr>
+        <td>3.</td>
+        <td>Stanisław Smykowski</td>
+        <td>Data Engineer</td>
+        <td>s184787@student.pg.edu.pl</td>
+    </tr>
+    <tr>
+        <td>4.</td>
+        <td>Mateusz Sowiński</td>
+        <td>Data Engineer</td>
+        <td>s165434@student.pg.edu.pl</td>
+    </tr>
+    <tr>
+        <td>5.</td>
+        <td>Miłosz Chojnacki</td>
+        <td>IOS Developer</td>
+        <td>s184934@student.pg.edu.pl</td>
+    </tr>
+</table>
 
 Za treningi sieci odpowiedzialny był Anton Delinac, pliki z serwisu OneDrive przesłał na serwer Jakub Dajczak. Przygotowywaniem danych zajmowali się Stanisław Smykowski oraz Mateusz Sowiński, za aplikację mobilną odpowiedzialny był Miłosz Chojnacki.
 
