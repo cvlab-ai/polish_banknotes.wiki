@@ -46,17 +46,10 @@ Politechnika Gdańska
     </tr>
     <tr>
         <td>1.00 </td>
-        <td>{opis np. wstępna wersja} </td>
-        <td>{np. całość} </td>
-        <td>{nazwisko, imię} </td>
-        <td>{data zmiany} </td>
-    </tr>
-    <tr>
-        <td>{wersja} </td>
-        <td>{opis np. dodanie etapu C} </td>
-        <td>{np. pkt 2, 2.3} </td>
-        <td>{nazwisko, imię} </td>
-        <td>{data zmiany}</td>
+        <td>pierwsza wersja</td>
+        <td>całość</td>
+        <td>Stanisław Smykowski</td>
+        <td>30.01.2023</td>
     </tr>
 </table>
 
@@ -98,28 +91,69 @@ Politechnika Gdańska
 # Wprowadzenie - o dokumencie
 
 ## Cel dokumentu
-
-_{nie zmieniać}_
-
 Celem dokumentu udokumentowanie zaplanowanego harmonogramu realizacji projektu w semestrze, planowanego podziału zadań w zespole projektowym, wskazanie i opisanie zadań oraz ról osób odpowiedzialnych, a także wyspecyfikowanie wymagań dla projektu wraz z kryteriami akceptacji, nałożonych przez opiekuna i klienta.
 
 ## Odbiorcy
 
-_{określenie adresatów dokumentu, może być to typ odbiorcy; tu: zleceniobiorca (Katedra), członkowie zespołu projektowego oraz wymienione z nazwiska osoby, do których dokument ma dotrzeć}_
+Odbiorcami dokumentu są odpowiednio:
+- Opiekun projektu: mgr inż. Jan Cychnerski
+- Koordynator katedralny: dr inż. Jarosław Kuchta, prof. uczelni
+- Członkowie zespołu projektowego:
+    - Jakub Dajczak
+    - Anton Delinac
+    - Stanisław Smykowski
+    - Mateusz Sowiński  
+    - Miłosz Chojnacki
+
 
 ## Terminologia
 
-_{wyjaśnienie używanych w dokumencie pojęć i skrótów, oznaczenia używane wewnątrz dokumentu np. oznaczenia wymagań}_
+iOS – system operacyjny Apple Inc. dla urządzeń mobilnych iPhone, iPod touch oraz iPad.
+
+sieć neuronowa - statystyczny model obliczeniowy stosowany w uczeniu maszynowym.
+
+open-source - rodzaj oprogramowania komputerowego, w którym kod źródłowy jest wydawany na podstawie licencji, na mocy której właściciel praw autorskich przyznaje użytkownikom prawa do badania, zmiany i rozpowszechniania oprogramowania w ramach licencji wolnego oprogramowania.
+
+GitHub - hostingowy serwis internetowy przeznaczony do projektów programistycznych wykorzystujących system kontroli wersji Git.
+
+OneDrive - wirtualny dysk autorstwa Microsoft.
 
 # Szczegółowy harmonogram prac zespołu projektowego
 
-_{główne etapy, wykonawcy, początek, koniec - w formie tabeli; należy zdefiniować przynajmniej 3 główne etapy realizacji projektu w semestrze}_
+<table>
+    <tr>
+        <td>numer</td>
+        <td>nazwa</td>
+        <td>wykonawcy</td>
+        <td>początek</td>
+        <td>koniec</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>prototyp aplikacji</td>
+        <td>Miłosz Chojnacki</td>
+        <td>1.10.2022</td>
+        <td>22.01.2023</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>zbieranie danych</td>
+        <td>Stanisław Smykowski, Matusz Sowiński, Anton Delinac, Jakub Dajczak</td>
+        <td>1.10.2022</td>
+        <td>29.01.2023</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>prototyp sieci</td>
+        <td>Anton Delinac</td>
+        <td>1.10.2022</td>
+        <td>30.01.2023</td>
+    </tr>
+</table>
 
 ## Opis etapów wytwarzania (prowadzenia projektu)
 
-_{główne zadania w poszczególnych etapach)_
-
-### Etap A (nazwa etapu)
+### Etap 1 (nazwa etapu)
 
 _{cele, produkty, kryteria akceptacji, główne zadania itp.}_
 
