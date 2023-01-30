@@ -193,17 +193,24 @@ W naszym zespole to był następujący podział
 |Stanisław Smykowski|50|
 |Mateusz Sowiński|500|
 
-
-
-
+Za treningi sieci odpowiedzialny był Anton Delinac, pliki z serwisu OneDrive przesłał na serwer Jakub Dajczak.
+Za aplikację mobilną odpowiedzialny był Miłosz Chojnacki.
 
 ## Osiągnięte wyniki
 
 _{tu należy rzeczowo opisać produkt pracy zespołu}_
 
+### Sieć neuronowa
+
+# TODO
+
+### Aplikacja mobilna
+
+# TODO
+
 ## Rozbieżności i zmiany w realizacji projektu
 
-_{tu uczciwe przedstawienie rozbieżności w stosunku do pierwotnego planu, wraz z uzasadnieniem i propozycją zmian w realizacji projektu }_
+Problematycznym okazał się czas i pogodzenie zadań wraz z rosnącą liczbą zadań i projektów pod koniec semestru. W planach było wykonanie szczegółowej instrukcji na temat "Jak poprawnie robić zdjęcia banknotom", jednak taka nie powstała. Zbieranie danych również okazało się problematyczne - również związane z brakiem czasu, ale i wyjazdami poszczególnych członków zespołu. Planujemy przeznaczyć na to początek II semestru, korzystając z miarę spokojnego początku.
 
 ## Postanowienia
 
