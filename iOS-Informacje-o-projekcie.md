@@ -20,20 +20,20 @@ Politechnika Gdańska
 <table>
     <tr>
         <td>Nazwa dokumentu/akronim: Informacje o projekcie – IoP</td>
-        <td>Nr wersji:  {wersja dokumentu np. 1.00} </td>
+        <td>Nr wersji: 1.00</td>
     </tr>
     <tr>
-        <td rowspan=4>Odpowiedzialny za dokument: {nazwisko, imię} </td>
-        <td>Data pierwszego sporządzenia:  {data wykonania pierwszej wersji dokumentu} </td>
+        <td rowspan=4>Odpowiedzialny za dokument: Mateusz Sowiński, Jakub Dajczak</td>
+        <td>Data pierwszego sporządzenia:  30.01.2023</td>
     </tr>
     <tr>
-        <td>Data ostatniej aktualizacji:  {data wykonania aktualnej wersji dokumentu} </td>
+        <td>Data ostatniej aktualizacji: 30.01.2023</td>
     </tr>
     <tr>
         <td>Studia I stopnia, inżynierskie</td>
     </tr>
     <tr>
-        <td>Semestr realizacji Projektu grupowego: 1 {nie zmieniać}</td>
+        <td>Semestr realizacji Projektu grupowego: 1</td>
     </tr>
 </table>
 
