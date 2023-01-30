@@ -77,9 +77,14 @@ Politechnika Gdańska
 
     1. [Opis zadań planowanych do realizacji ze wskazaniem osób odpowiedzialnych](#opis-zadań-planowanych-do-realizacji-ze-wskazaniem-osób-odpowiedzialnych)
 
-        1. [Nazwa zadania/roli](#nazwa-zadaniaroli)
+        1. [implementacja aplikacji](#implementacja-aplikacji)
 
-        2. [Nazwa zadania/roli](#nazwa-zadaniaroli)
+        2. [wstępne testowanie spełnienia wymagań interfaceu](#wstępne-testowanie-spełnienia-wymagań-interfaceu)
+        3. [uporządkowanie starych danych](#uporządkowanie-starych-danych)
+        4. [dodanie potrzebnych zdjęć](#dodanie-potrzebnych-zdjęć)
+        5. [wykonanie treningów](#wykonanie-treningów)
+        6. [Ocena jakości wytrenowanej sieci](#Ocena-jakości-wytrenowanej-sieci)
+
 
 4. [Wymagania dla produktu i kryteria akceptacji](#wymagania-dla-produktu-i-kryteria-akceptacji)
 
@@ -163,6 +168,8 @@ Produktem jest opisana wyżej aplikacja.
 
 Kryteria akceptacji to niezauważalne opóźnienia w działaniu, spełnianie wymagań dotyczących interface-ów dla osób niewidomych i niedowidzących, korzystanie z natywnych technologi dla danego systemu operacyjnego.
 
+Główne zadania: implementacja aplikacji oraz wstępne testowanie spełnienia wymagań interface-u
+
 ### Etap 2 (zbieranie danych)
 Celem tego etapu jest uporządkowanie danych, które dostaliśmy od poprzednich edycji podobnego projektu oraz rozszerzenie tego zbioru. Należy połączyć dwa zbiory danych, wyeliminować powtarzające się zdjęcia, Dodatkowo należy zapisać utworzone zbiory danych w ustalony przez grupę sposób na dysku One Drive. Należy również oszacować ilość zdjęć w zbiorach danych, które posiadają dane cechy (np.: słabe oświetlenie, prawa/lewa ręka) i dodać do nich takie, których jest mało.
 
@@ -170,7 +177,7 @@ Produktem jest usystematyzowany i zbalansowany zbiór danych do trenowania sieci
 
 Kryteria akceptacji to spełnienie wymagań co do struktury zbioru uczącego ustalonych przez grupę.
 
-Główne zadania: przeglądanie gotowych danych, usuwanie duplikatów, dodawanie potrzebnych zdjęć.
+Główne zadania: uporządkowanie starych danych, dodanie potrzebnych zdjęć.
 
 ### Etap 3 (prototyp sieci)
 Celem tego etapu jest wytworzenie protptypu sieci do rozpoznawania polskich banknotów. Dane potrzebne do treningów przygotowane zostały w poprzednim etapie. Należy wykonać treningi optymalizując hiper-parametry sieci w celu uzyskania jak największego procentu poprawnych predykcji.
@@ -179,21 +186,30 @@ Produktem jest prototyp sieci, który można wgrać do aplikacji mobilnej. Sieć
 
 Kryteria akceptacji to minimum 95% skuteczności predykcji dla danych testowych.
 
-Główne zadania: wykopnanie treningów na udostępnionych serwerach uczelnianych. Ocena jakości wytrenowanej sieci.
+Główne zadania: wykonanie treningów na udostępnionych serwerach uczelnianych. Ocena jakości wytrenowanej sieci.
 
 # Planowany podział zadań i ról w projekcie w zespole projektowym
 
 ## Opis zadań planowanych do realizacji ze wskazaniem osób odpowiedzialnych
 
-_{główne zadania w poszczególnych etapach, wykazanych w harmonogramie z punktu 2)_
-
-### Nazwa zadania/roli
-
-_{wyszczególnione zadania/role, osoba odpowiedzialna/wykonawca lub wykonawcy)_
-
-### Nazwa zadania/roli
-
-_{wyszczególnione zadania/role, osoba odpowiedzialna/wykonawca lub wykonawcy)_
+### implementacja aplikacji
+Osoba odpowiedzialna: Miłosz Chojnacki
+Wykonawca: Miłosz Chojnacki
+### wstępne testowanie spełnienia wymagań interfaceu
+Osoba odpowiedzialna: Miłosz Chojnacki
+Wykonawca: Miłosz Chojnacki, Anton Delinac
+### uporządkowanie starych danych
+Osoba odpowiedzialna: Jakub Dajczak
+Wykonawca: Jakub Dajczak, Stanisław Smykowski, Anton Delinac, Mateusz Sowiński
+### dodanie potrzebnych zdjęć
+Osoba odpowiedzialna: Jakub Dajczak
+Wykonawca: Jakub Dajczak, Stanisław Smykowski, Anton Delinac, Mateusz Sowiński
+### wykonanie treningów
+Osoba odpowiedzialna: Anton Delinac
+Wykonawca: Jakub Dajczak, Anton Delinac
+### Ocena jakości wytrenowanej sieci
+Osoba odpowiedzialna: Anton Delinac
+Wykonawca: Anton Delinac
 
 # Wymagania dla produktu i kryteria akceptacji
 
