@@ -228,7 +228,10 @@ Tabela 3.2. Osoby pełniące nadzór nad projektem
 
  ## Zarządzanie jakością w projekcie
 
-{W tym punkcie należy opisać metody zarządzania jakością w projekcie, czyli powinien się tu znaleźć opis metod weryfikacji poprawności wykonanych części projektu, metodę kontroli dokumentacji (czyli np. sprawdzanie dokumentu przez inną osobę niż autor przed wysłaniem do serwisu projektowego), metodę kontroli wykonywanych prac przez poszczególne osoby, bieżąca współpraca z klientem i weryfikacja spełniania oczekiwań itp.}
+Zapewnienie jakości w projekcie odbywa się przez:
+- Sprawdzenia poprawności/jakości kodu/dokumentacji/zbioru danych (pull request)
+- Wewnętrzne testy manualne sprawdzające jakość wprowadzonych zmian
+- Spotkania z opiekunem/klientem, gdzie ustalany jest zakres prac na najbliższy okres, oraz datę następnego spotkania
 
 # Analiza ryzyka i zarządzanie ryzykiem w projekcie
 
