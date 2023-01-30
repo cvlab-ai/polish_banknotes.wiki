@@ -20,17 +20,17 @@ Politechnika Gdańska
 <table>
     <tr>
         <td>Nazwa / kod dokumentu: Dokumentacja techniczna produktu – DTP</td>
-        <td>Nr wersji:  {wersja dokumentu np. 1.00} </td>
+        <td>Nr wersji:  1.00 </td>
     </tr>
     <tr>
         <td rowspan=3>Odpowiedzialny za dokument: {nazwisko, imię} </td>
-        <td>Data pierwszego sporządzenia:  {data wykonania pierwszej wersji dokumentu} </td>
+        <td>Data pierwszego sporządzenia: 30.01.2023</td>
     </tr>
     <tr>
-        <td>Data ostatniej aktualizacji:  {data wykonania aktualnej wersji dokumentu} </td>
+        <td>Data ostatniej aktualizacji: 30.01.2023</td>
     </tr>
     <tr>
-        <td>Semestr realizacji Projektu grupowego: {wpisać 1 lub 2}</td>
+        <td>Semestr realizacji Projektu grupowego: 1</td>
     </tr>
 </table>
 
@@ -45,22 +45,27 @@ Politechnika Gdańska
         <td>Data</td>
     </tr>
     <tr>
-        <td>1.00 </td>
-        <td>{opis np. wstępna wersja} </td>
-        <td>{np. całość} </td>
-        <td>{nazwisko, imię} </td>
-        <td>{data zmiany} </td>
+        <td>0.8</td>
+        <td>Opis sieci</td>
+        <td>Dokumentacja techniczna projektu</td>
+        <td>Delinac Anton</td>
+        <td>30.01.2023</td>
     </tr>
     <tr>
-        <td>{wersja} </td>
-        <td>{opis np. dodanie etapu C} </td>
-        <td>{np. pkt 2, 2.3} </td>
-        <td>{nazwisko, imię} </td>
-        <td>{data zmiany}</td>
+        <td>0.9</td>
+        <td>Opis aplikacji</td>
+        <td>Dokumentacja techniczna projektu</td>
+        <td>Chojnacki Miłosz</td>
+        <td>30.01.2023</td>
+    </tr>
+    <tr>
+        <td>1.00</td>
+        <td>Uzupełnienie informacji</td>
+        <td>Całość</td>
+        <td>Dajczak Jakub</td>
+        <td>30.01.2023</td>
     </tr>
 </table>
-
-{UWAGA: w II semestrze dokumentacja może być rozszerzeniem dokumentacji z semestru I (nowa wersja dokumentu), może być też nowym plikiem}
 
 # **Spis treści**
 1. [Wprowadzenie - o dokumencie](#wprowadzenie---o-dokumencie)
@@ -75,13 +80,9 @@ Politechnika Gdańska
 
 2. [Dokumentacja techniczna projektu](#dokumentacja-techniczna-projektu)
 
-3. [Załączniki](#załączniki)
-
 # Wprowadzenie - o dokumencie
 
 ## Cel dokumentu
-
-_{nie zmieniać}_
 
 Celem dokumentu jest udokumentowanie informacji dotyczących produktu, jego cech funkcjonalnych, parametrów technicznych, schematów blokowych, oprogramowania, wyników działania, zdjęć produktu, pomiarów, testów oraz innych elementów wymaganych przez opiekuna i klienta.
 
@@ -91,11 +92,17 @@ _{określenie, co wchodzi w zakres dokumentu, a co nie wchodzi, ew. wskazanie na
 
 ## Odbiorcy
 
-_{określenie adresatów dokumentu, może być to typ odbiorcy; tu: zleceniobiorca (Katedra), członkowie zespołu projektowego oraz wymienione z nazwiska osoby, do których dokument ma dotrzeć}_
+Odbiorcami dokumentu są odpowiednio:
+- Opiekun projektu: mgr inż. Jan Cychnerski
+- Koordynator katedralny: dr inż. Jarosław Kuchta, prof. uczelni
+- Członkowie zespołu projektowego:
+    - Jakub Dajczak
+    - Anton Delinac
+    - Stanisław Smykowski
+    - Mateusz Sowiński  
+    - Miłosz Chojnacki
 
 ## Terminologia
-
-_{wyjaśnienie używanych w dokumencie pojęć i skrótów, oznaczenia używane wewnątrz dokumentu np. oznaczenia wymagań}_
 
 <table>
     <tr>
@@ -121,8 +128,6 @@ _{wyjaśnienie używanych w dokumencie pojęć i skrótów, oznaczenia używane 
 </table>
 
 # Dokumentacja techniczna projektu
-
-_{o zakresie dokumentacji decyduje opiekun, tu należy zacząć opis rozwiązania technicznego wg zaleceń opiekuna, w układzie redakcyjnym najlepiej oddającym charakter projektu – kolejne rozdziały, podrozdziały, punkty}_
 
 ## 1. Sieć neuronowa
 
@@ -157,43 +162,3 @@ Aplikacja przechwytuje klatki z tylnej domyślnej kamery, które są następnie 
 ### 2.3 Deweloperskie funkcjonalności aplikacji
 
 Dla łatwiejszego rozwijania i testowania aplikacji został zaimplementowany tryb deweloperski aplikacji. Tryb ten pozwala na dokładniejszą analizę działania modelu, pokazując trzy najbardziej prawdopodobne klasy wraz z procentem pewności. Dodatkowo możliwe jest podmienianie modelu w czasie działania aplikacji, dzięki czemu zmieniając model, nie trzeba budować aplikacji od nowa. 
-
-# Załączniki
-
-_{wszelkie dokumenty nie dające się wkomponować w prosty sposób w tekst, należy dołączyć w osobnych plikach, a ich spis przedstawić w formie tabeli, przykładowo:}_
-
-Tabela 3.1. Lista załączników
-
-<table>
-    <tr>
-        <td>L.p.</td>
-        <td>Nazwa dokumentu</td>
-        <td>Nazwa pliku</td>
-    </tr>
-    <tr>
-        <td>1.</td>
-        <td>Schemat funkcjonalny</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>2.</td>
-        <td>Schemat blokowy</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>3.</td>
-        <td>Schemat ideowy</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>4.</td>
-        <td>Wykaz elementów</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>5.</td>
-        <td>Karta katalogowa, itp.</td>
-        <td></td>
-    </tr>
-</table>
-
