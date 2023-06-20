@@ -131,7 +131,7 @@ Do treningu sieci korzystaliśmy z serwera DGX station udostępnionego nam przez
 
 ### 2.2.2. Dopracowanie finalnej wersji aplikacji
 
-
+Udało się znacząco poprawić wydajność aplikacji oraz dodać automatycznie oświetlanie zbyt ciemnych klatek w stopniu zadowalającym. Nie udało się natomiast dodać menu i opublikować aplikacji na AppStore. Czas, który przypadł na stworzenie menu poświęcono na poprawienie wydajności, ponieważ problem ten okazał się bardziej złożony niż zakładano. Nie udało się opublikować aplikacji w AppStore ze względu na bardzo skomplikowany proces oraz potrzebny dość duży wkład finansowy.
 
 ### 2.2.3. Publikacja kodu jako projekt open-source oraz dokumentacji
 
@@ -234,7 +234,7 @@ _Tabela. 3.1. Specyfikacja opracowanych dokumentów w 1 semestrze_
         <td>PG_WETI_Plakat.pdf</td>
     </tr>
     <tr>
-        <td>4</td>
+        <td>5</td>
         <td>Raport semestralny</td>
         <td>RS.pdf</td>
     </tr>

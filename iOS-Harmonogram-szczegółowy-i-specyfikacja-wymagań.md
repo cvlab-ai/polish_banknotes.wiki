@@ -222,7 +222,7 @@ Główne zadania: wykonanie treningów na udostępnionych serwerach uczelnianych
 
 ### 2.1.4. Etap 4 (ostateczna wersja aplikacji)
 
-Celem tego etapu jest wykonanie ostatecznej wersji aplikacji. Poprawienie wszystkich błędów zgłaszanych przez developerów i testerów. Należy zadbać, aby dodane były wszystkie funkcjonalności potrzebne do zaakceptowania aplikacji, a więc przede wszystkim opóźnienia na odpowiednio niskim poziomie, zgodność z wymaganiami interfejsów dla osób niewidomych.
+Etap ten zakłada przygotowanie aplikacji, która będzie płynnie działała i efektywniej wykorzystywała moc obliczeniową urządzenia mobilnego. Planowane jest również przygotowanie prostego menu, z kilkoma ustawieniami personalizacji aplikacji i krótkiego wprowadzania - jak korzystać z aplikacji. Ostatecznie opublikowanie aplikacji w AppStore.
 
 Produktem jest opisana wyżej aplikacja w ostatecznej wersji.
 
