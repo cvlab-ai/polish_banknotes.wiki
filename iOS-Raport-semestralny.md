@@ -279,7 +279,7 @@ _Tabela. 3.1. Specyfikacja opracowanych dokumentów w 1 semestrze_
         <td>PG_WETI_Plakat.pdf</td>
     </tr>
     <tr>
-        <td>4</td>
+        <td>5</td>
         <td>Raport semestralny</td>
         <td>RS.pdf</td>
     </tr>

@@ -70,7 +70,7 @@ Politechnika Gdańska
         <td>Uzupełnienie informacji po 2 semestrze</td>
         <td>Całość</td>
         <td>Dajczak Jakub</td>
-        <td>30.01.2023</td>
+        <td>20.06.2023</td>
     </tr>
 </table>
 

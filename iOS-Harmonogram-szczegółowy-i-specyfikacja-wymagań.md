@@ -65,6 +65,13 @@ Politechnika Gdańska
         <td>Jakub Dajczak</td>
         <td>20.06.2023</td>
     </tr>
+        <tr>
+        <td>2.01 </td>
+        <td>harmonogram 2 semestru</td>
+        <td>Opis etapów wytwarzania (prowadzenia projektu)</td>
+        <td>Stanisław Smykowski</td>
+        <td>20.06.2023</td>
+    </tr>
 
 </table>
 
@@ -197,7 +204,7 @@ Główne zadania: implementacja aplikacji oraz wstępne testowanie spełnienia w
 
 Celem tego etapu jest uporządkowanie danych, które dostaliśmy od poprzednich edycji podobnego projektu oraz rozszerzenie tego zbioru. Należy połączyć dwa zbiory danych, wyeliminować powtarzające się zdjęcia, Dodatkowo należy zapisać utworzone zbiory danych w ustalony przez grupę sposób na dysku One Drive. Należy również oszacować ilość zdjęć w zbiorach danych, które posiadają dane cechy (np.: słabe oświetlenie, prawa/lewa ręka) i dodać do nich takie, których jest mało.
 
-Produktem jest usystematyzowany i zbalansowany zbiór danych do trenowania sieci neueronowej.
+Produktem jest usystematyzowany i zbalansowany zbiór danych do trenowania sieci neutronowej.
 
 Kryteria akceptacji to spełnienie wymagań co do struktury zbioru uczącego ustalonych przez grupę.
 
@@ -215,9 +222,33 @@ Główne zadania: wykonanie treningów na udostępnionych serwerach uczelnianych
 
 ### 2.1.4. Etap 4 (ostateczna wersja aplikacji)
 
+Celem tego etapu jest wykonanie ostatecznej wersji aplikacji. Poprawienie wszystkich błędów zgłaszanych przez developerów i testerów. Należy zadbać, aby dodane były wszystkie funkcjonalności potrzebne do zaakceptowania aplikacji, a więc przede wszystkim opóźnienia na odpowiednio niskim poziomie, zgodność z wymaganiami interfejsów dla osób niewidomych.
+
+Produktem jest opisana wyżej aplikacja w ostatecznej wersji.
+
+Kryteria akceptacji to niezauważalne opóźnienia w działaniu, spełnianie wymagań dotyczących interface-ów dla osób niewidomych i niedowidzących, korzystanie z natywnych technologi dla danego systemu operacyjnego.
+
+Główne zadania: dalszy rozwój aplikacji z poprzednich etapów oraz testowanie jej działania. Rozwiązanie problemów zauważonych po stworzeniu wstępnej wersji aplikacji w poprzednich punktach.
+
 ### 2.1.5. Etap 5 (ostateczna wersja sieci)
 
+Celem tego etapu jest dopracowanie prototypu sieci powstałego w poprzednich etapach. Dane potrzebne do treningów przygotowane zostały w etapie 2. Należy wykonać dokładniejsze treningi optymalizując hiper-parametry sieci w celu uzyskania jak największego procentu poprawnych predykcji.
+
+Produktem jest ostateczna wersja sieci, którą można użyć w aplikacji mobilnej i pozwala na odpowiednio skuteczną klasyfikacjię banknotów.
+
+Kryteria akceptacji to minimum 99% skuteczności predykcji dla danych testowych.
+
+Główne zadania: wykonanie dodatkowych treningów na udostępnionych serwerach uczelnianych. Ocena jakości wytrenowanej sieci. Poprawianie hiper-parametrów sieci.
+
 ### 2.1.6. Etap 6 (testy z użytkownikami)
+
+Celem tego etapu jest przeprowadzenie testów z wybraną grupą użytkowników. Ma to na celu wykrycie ewentualnych błędów w interfejsie aplikacji i dostosowanie jej do wymagań rzeczywistych użytkownikow końcowych. Jest to o tyle ważne, że grupa projektowa nie ma takiego doświadczenia jak grupa docelowa użytkowników.
+
+Produktem jest przeprowadzenie testów i zebranie informacji zwrotnej w ustrukturyzowany sposób.
+
+Kryteria akceptacji to przeprowadzenie testów z 5 użytkownikami.
+
+Główne zadania: znaleźienie grupy docelowych użytkoników aplikacji. Nawiązanie kontaktu i wybranie 5 reprezentantów do przeprowadzania testów. Przeprowadzenie testów w środowisku produkcyjnym pod kontrolą i obserwacją grupy projektowej. Zapisanie i opraccowanie wyników testów. Wprowadzenie ewentualnych zmian w apikacji.
 
 # 3. Planowany podział zadań i ról w projekcie w zespole projektowym
 

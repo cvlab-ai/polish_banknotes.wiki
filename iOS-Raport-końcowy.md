@@ -20,7 +20,7 @@ Politechnika Gdańska
 <table>
     <tr>
         <td>Nazwa / kod dokumentu: Raport końcowy – RK</td>
-        <td>Nr wersji:  TODO</td>
+        <td>Nr wersji:  1</td>
     </tr>
     <tr>
         <td rowspan=3>Odpowiedzialny za dokument: Dajczak Jakub </td>
@@ -46,17 +46,10 @@ Politechnika Gdańska
     </tr>
     <tr>
         <td>1.00 </td>
-        <td>{opis np. wstępna wersja}</td>
-        <td>{np. całość} </td>
-        <td>{nazwisko, imię} </td>
-        <td>{data zmiany} </td>
-    </tr>
-    <tr>
-        <td>{wersja} </td>
-        <td>{opis np. dodanie etapu C} </td>
-        <td>{np. pkt 2, 2.3} </td>
-        <td>{nazwisko, imię} </td>
-        <td>{data zmiany}</td>
+        <td>Pierwsza wersja raportu</td>
+        <td>Całość</td>
+        <td>Wielu autorów - współpraca przeez LiveShare</td>
+        <td>20.06.2023</td>
     </tr>
 </table>
 
@@ -72,14 +65,14 @@ Politechnika Gdańska
   - [2.2. Zakres wykonanych prac i ich charakterystyka](#22-zakres-wykonanych-prac-i-ich-charakterystyka)
     - [2.2.1. Treningi sieci neuronowych](#221-treningi-sieci-neuronowych)
     - [2.2.2. Dopracowanie finalnej wersji aplikacji](#222-dopracowanie-finalnej-wersji-aplikacji)
-    - [2.2.3. Publikacja zbioru danych, kodu oraz dokumentacji](#223-publikacja-zbioru-danych-kodu-oraz-dokumentacji)
+    - [2.2.3. Publikacja kodu jako projekt open-source oraz dokumentacji](#223-publikacja-kodu-jako-projekt-open-source-oraz-dokumentacji)
+    - [2.2.4. Testy z użytkownikami](#224-testy-z-użytkownikami)
   - [2.3. Charakterystyka pracy zespołowej](#23-charakterystyka-pracy-zespołowej)
   - [2.4. Osiągnięte wyniki](#24-osiągnięte-wyniki)
     - [2.4.1 Sieć neuronowa](#241-sieć-neuronowa)
     - [2.4.2 Aplikacja mobilna](#242-aplikacja-mobilna)
   - [2.5. Rozbieżności i zmiany w realizacji projektu](#25-rozbieżności-i-zmiany-w-realizacji-projektu)
 - [3. Załączniki](#3-załączniki)
-
 
 # 1. Wprowadzenie - o dokumencie
 
@@ -88,8 +81,6 @@ Politechnika Gdańska
 Celem dokumentu jest końcowe wskazanie wykonanych prac z podaniem ich krótkiej charakterystyki (tylko w 2 semestrze), wskazanie rozbieżności wykonywanych prac w stosunku do planowanych, podsumowanie prac z wykazaniem pracy zespołowej oraz wyspecyfikowanie listy dokumentów wytworzonych w projekcie (wersji końcowych – lista obejmuje dokumenty z obu semestrów w wersjach ostatecznych), które zostały umieszczone i zatwierdzone przez opiekuna w serwisie SPG.
 
 ## 1.2. Zakres dokumentu
-
-_{określenie, co wchodzi w zakres dokumentu, a co nie wchodzi, ew. wskazanie na dokumenty powiązane}_
 
 Dokument opisuje cele, zadania oraz osiągnięcia i pozwala zobrazować jak przebiegała praca w tym semestrze. Na końcu dokumentu znajduje się tabela załączników, gdzie można zapoznać się z innymi aspektami naszej pracy.
 
@@ -127,19 +118,16 @@ Tensorflow - biblioteka programistyczna napisana przez Google Brain Team. Wykorz
 
 ## 2.1. Założenia początkowe
 
-_{tu należy przypomnieć w telegraficznym skrócie założenia przyjęte na początku semestru II}_
-
 - dalsze treningi i testy sieci neuronowych do detekcji i klasyfikacji obrazów banknotów
 - dopracowanie finalnej wersji aplikacji mobilnej na system iOS przystosowanej do wykorzystania przez osoby niewidome oraz niedowidzące, umożliwiającej uruchomienie wytworzonych sieci neuronowych w czasie rzeczywistym
 - publikacja zbioru danych, kodu jako projekt open-source oraz dokumentacji technicznej aplikacji
+- testy z użytkownikami
 
 ## 2.2. Zakres wykonanych prac i ich charakterystyka
 
-_{tu należy rzeczowo opisać główne prace wykonane w II semestrze, z podaniem krótkiej ich charakterystyki; może być tabela}_
-
 ### 2.2.1. Treningi sieci neuronowych
 
-Do treningu sieci korzystaliśmy z serwera DGX station udostępnionego nam przez Katedrę Inżynierii Biomedycznej. Do implementacji sieci neuronowej wykorzystano bibliotekę Tensorflow w wersji 2.4.1 opartą na języku Python 3.8.10. Komponenty fizyczne tj. model karty graficznej użytej do treningu modelu predykcyjnego to NVIDIA A40.
+Do treningu sieci korzystaliśmy z serwera DGX station udostępnionego nam przez Katedrę Inżynierii Biomedycznej oraz własnych zasobów. Do implementacji sieci neuronowej wykorzystano bibliotekę Tensorflow w wersji 2.4.1 opartą na języku Python 3.8.10. Komponenty fizyczne tj. model karty graficznej użytej do treningu modelu predykcyjnego to NVIDIA A40.
 
 ### 2.2.2. Dopracowanie finalnej wersji aplikacji
 
@@ -149,9 +137,11 @@ Do treningu sieci korzystaliśmy z serwera DGX station udostępnionego nam przez
 
 Wraz z zespołem odpowiedzialnym za aplikację mobilną na system Android założyliśmy z pomocą opiekuna repozytorium GitHub oraz stworzyliśmy projekt, na którym tworzymy zadania i przypisujemy do odpowiednich osób. Kod aplikacji udostępniamy na licencji GPL-3.0 pod linkiem [https://github.com/cvlab-ai/polish_banknotes](https://github.com/cvlab-ai/polish_banknotes).
 
-## 2.3. Charakterystyka pracy zespołowej
+### 2.2.4. Testy z użytkownikami
 
-_ **{tu należy rzeczowo wskazać, kto co wykonywał, w jaki sposób kierowano projektem, jak przydzielano zadania, wskazać wkład poszczególnych osób w proces tworzenia produktu, dokumentowania, obsługi systemu SPG, współpracy z klientem, opiekunem itp.; należy wykazać jak realizowano pracę zespołową; może być tabela}** _
+Testy z potencjalnymi użytkownikami nie odbyły się w trakcie trwania tego semestru
+
+## 2.3. Charakterystyka pracy zespołowej
 
 Każda osoba w naszym zespole miała swoją rolę oraz zadania, za które była odpowiedzialna.
 <table>
@@ -193,35 +183,27 @@ Każda osoba w naszym zespole miała swoją rolę oraz zadania, za które była 
     </tr>
 </table>
 
-Za treningi sieci odpowiedzialny był Anton Delinac, pliki z serwisu OneDrive przesłał na serwer Jakub Dajczak. Przygotowywaniem danych zajmowali się Stanisław Smykowski oraz Mateusz Sowiński, za aplikację mobilną odpowiedzialny był Miłosz Chojnacki.
+Za treningi sieci odpowiedzialni byli Anton Delinac oraz Jakub Dajczak. Za koordynację pracy zespołu, rozdzielanie zadań oraz kontrolowanie repozytorium kodu odpowiedzialny był Jakub Dajczak. Przygotowywaniem danych oraz dokumentów zajmowali się Stanisław Smykowski oraz Mateusz Sowiński, za aplikację mobilną odpowiedzialny był Miłosz Chojnacki.
 
 Zadania przypisywaliśmy z wykorzystaniem systemu GitHub i wbudowanej w platformę funkcji projektu. Każdy z członków miał możliwość ich podglądu oraz edycji. Plan zadań ustalał kierownik z klientem/opiekunem projektu. Spotkania odbywały się co 2 tygodnie(kiedy była taka możliwość). Trwały w okolicach 40-60 min. Omawiany był na nich dotychczasowy progres, wykonane zadania i przyszłe cele. Kierownik przygotowywał podsumowanie dotyczące tego spotkania i udostępniał je na serwisie GitHub korzystając z funkcji dyskusji.
 
 ## 2.4. Osiągnięte wyniki
 
-_{tu należy rzeczowo opisać finalny produkt pracy zespołu}_
-
 ### 2.4.1 Sieć neuronowa
 
-Wyniki sieci nie robią wrażenia, jednak pozostaje cały semestr na szkolenie tej sieci.
+Sieć neuronowa trenowana przez nasz zespół nie osiągneła satysfakcynujących wyników, aby mogła zostać użyta w środowisku produkcyjnym. Z tego też powodu ostateczna wersja aplikacji korzysta z sieci wytrenowanej przez zespół tworzący aplikację na platformę Android.
 
 ### 2.4.2 Aplikacja mobilna
 
-Działa, implementuje część wytycznych skierowwanych do osób niewidomych.
+
 
 ## 2.5. Rozbieżności i zmiany w realizacji projektu
 
-_{tu uczciwe przedstawienie rozbieżności w stosunku do pierwotnego planu, wraz z uzasadnieniem jak problemy zostały rozwiązane}_
+Jak wspomniano wyżej, nie udało się uzyskać akceptowalnego wyniku dla sieci neuronowej. Wynikało to głównie z braku doświadczenia członków zespołu w dziedzin klasyfikacji obrazów. Problematycznym okazał się także czas i pogodzenie zadań wraz z rosnącą liczbą zadań i projektów pod koniec semestru. Zespół był zmuszony przeznaczyć większe środki na realizację projektów inżynierskich oraz zaliczenie przedmiotów.
 
-No kurde masakra
+Przez problemy z organizacją czasu oraz budżetu, zespół nie był w stanie zrealizować wszystkich założeń projektu. Nie udało się przeprowadzić testów z użytkownikami zewnętrznymi.
 
 # 3. Załączniki
-
-_{pełna lista aktualnych-końcowych wersji dokumentów, wypracowanych w trakcie realizacji projektu przez 2 semestry, wraz z wyszczególnioną aktualną wersją raportu końcowego; w szczególności:_
-
-_- umieszczamy tutaj listę dokumentów z 1 semestru (zgodną z treścią raportu semestralnego), ale w najnowszych wersjach (jeśli podlegały korekcie, rozszerzeniu itp. i oznaczono je nowymi numerami wersji)_
-
-_- umieszczamy tutaj listę dokumentów z 2 semestru w najnowszych wersjach, w tym również wpisujemy raport końcowy}_
 
 _Tabela. 3.1. Specyfikacja opracowanych dokumentów w 1 semestrze_
 
@@ -279,7 +261,7 @@ _Tabela. 3.2. Specyfikacja opracowanych dokumentów w 2 semestrze_
     <tr>
         <td>3</td>
         <td>Plakat informacyjny projektu grupowego</td>
-        <td>PG_WETI_Plakat2.pdf</td>
+        <td>PG_WETI_Plakat_sem2.pdf</td>
     </tr>
     <tr>
         <td>4</td>
