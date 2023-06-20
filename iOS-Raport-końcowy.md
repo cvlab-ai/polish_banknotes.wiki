@@ -266,6 +266,6 @@ _Tabela. 3.2. Specyfikacja opracowanych dokumentów w 2 semestrze_
     <tr>
         <td>4</td>
         <td>Raport końcowy</td>
-        <td>RS2.pdf</td>
+        <td>RK.pdf</td>
     </tr>
 </table>
