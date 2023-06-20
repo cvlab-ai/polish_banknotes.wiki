@@ -20,7 +20,7 @@ Politechnika Gdańska
 <table>
     <tr>
         <td>Nazwa / kod dokumentu: Harmonogram szczegółowy i specyfikacja wymagań – HSiSW</td>
-        <td>Nr wersji: 1.01</td>
+        <td>Nr wersji: 2.02</td>
     </tr>
     <tr>
         <td rowspan=3>Odpowiedzialny za dokument: Stanisław Smykowski </td>
@@ -65,13 +65,21 @@ Politechnika Gdańska
         <td>Jakub Dajczak</td>
         <td>20.06.2023</td>
     </tr>
-        <tr>
+    <tr>
         <td>2.01 </td>
         <td>harmonogram 2 semestru</td>
         <td>Opis etapów wytwarzania (prowadzenia projektu)</td>
         <td>Stanisław Smykowski</td>
         <td>20.06.2023</td>
     </tr>
+    <tr>
+        <td>2.02</td>
+        <td>harmonogram 2 semestru</td>
+        <td>Opis etapów wytwarzania (prowadzenia projektu)</td>
+        <td>Miłosz Chojnacki</td>
+        <td>20.06.2023</td>
+    </tr>
+    
 
 </table>
 
