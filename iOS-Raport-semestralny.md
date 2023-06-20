@@ -67,57 +67,40 @@ Politechnika Gdańska
     </tr>
 </table>
 
-# **Spis treści**
-1. [Wprowadzenie - o dokumencie](#wprowadzenie---o-dokumencie)
+<h2>Spis treści</h2>
 
-    1. [Cel dokumentu](#cel-dokumentu)
+- [1. Wprowadzenie - o dokumencie](#1-wprowadzenie---o-dokumencie)
+  - [1.1. Cel dokumentu](#11-cel-dokumentu)
+  - [1.2. Zakres dokumentu](#12-zakres-dokumentu)
+  - [1.3. Odbiorcy](#13-odbiorcy)
+  - [1.4. Terminologia](#14-terminologia)
+- [2. Rezultaty projektu](#2-rezultaty-projektu)
+  - [2.1. Założenia początkowe](#21-założenia-początkowe)
+  - [2.2. Zakres wykonanych prac i ich charakterystyka](#22-zakres-wykonanych-prac-i-ich-charakterystyka)
+    - [2.2.1. Publikacja zbioru danych oraz kodu](#221-publikacja-zbioru-danych-oraz-kodu)
+    - [2.2.2. Rozbudowa zbioru danych](#222-rozbudowa-zbioru-danych)
+    - [2.2.3. Budowa i trening sieci neuronowych](#223-budowa-i-trening-sieci-neuronowych)
+    - [2.2.4. Przygotowanie aplikacji mobilnej](#224-przygotowanie-aplikacji-mobilnej)
+  - [2.3. Charakterystyka pracy zespołowej](#23-charakterystyka-pracy-zespołowej)
+  - [2.4. Osiągnięte wyniki](#24-osiągnięte-wyniki)
+    - [2.4.1. Sieć neuronowa](#241-sieć-neuronowa)
+    - [2.4.2. Aplikacja mobilna](#242-aplikacja-mobilna)
+  - [2.5. Rozbieżności i zmiany w realizacji projektu](#25-rozbieżności-i-zmiany-w-realizacji-projektu)
+  - [2.6. Postanowienia](#26-postanowienia)
+  - [2.7. Plany na kolejny semestr prac](#27-plany-na-kolejny-semestr-prac)
+- [3. Załączniki](#3-załączniki)
 
-    2. [Zakres dokumentu](#zakres-dokumentu)
+# 1. Wprowadzenie - o dokumencie
 
-    3. [Odbiorcy](#odbiorcy)
-
-    4. [Terminologia](#terminologia)
-
-2. [Rezultaty projektu](#rezultaty-projektu)
-
-    1. [Założenia początkowe](#założenia-początkowe)
-
-    2. [Zakres wykonanych prac i ich charakterystyka](#zakres-wykonanych-prac-i-ich-charakterystyka)
-
-        1. [Publikacja zbioru danych oraz kodu](#publikacja-zbioru-danych-oraz-kodu)
-
-        2. [Rozbudowa zbioru danych](#rozbudowa-zbioru-danych)
-
-        3. [Budowa i trening sieci neuronowych](#budowa-i-trening-sieci-neuronowych)
-
-        4. [Przygotowanie aplikacji mobilnej](#przygotowanie-aplikacji-mobilnej)
-
-    3. [Charakterystyka pracy zespołowej](#charakterystyka-pracy-zespołowej)
-
-    4. [Osiągnięte wyniki](#osiągnięte-wyniki)
-
-        1. [Sieć neuronowa](#sieć-neuronowa)
-        2. [Aplikacja mobilna](#aplikacja-mobilna)
-
-    5. [Rozbieżności i zmiany w realizacji projektu](#rozbieżności-i-zmiany-w-realizacji-projektu)
-
-    6. [Postanowienia](#postanowienia)
-
-    7. [Plany na kolejny semestr prac](#plany-na-kolejny-semestr-prac)
-
-3. [Załączniki](#załączniki)
-
-# Wprowadzenie - o dokumencie
-
-## Cel dokumentu
+## 1.1. Cel dokumentu
 
 Celem dokumentu jest okresowe wskazanie wykonanych prac z podaniem ich krótkiej charakterystyki, wskazanie rozbieżności wykonywanych prac w stosunku do planowanych, podsumowanie prac z wykazaniem pracy zespołowej, krótkie wskazanie planów na II semestr oraz wyspecyfikowanie listy dokumentów, wytworzonych w projekcie (wersji końcowych), które zostały umieszczone i zatwierdzone przez opiekuna w serwisie SPG.
 
-## Zakres dokumentu
+## 1.2. Zakres dokumentu
 
 Dokument opisuje cele, zadania oraz osiągnięcia i pozwala zobrazować jak przebiegała praca w tym semestrze. Na końcu dokumentu znajduje się tabela załączników, gdzie można zapoznać się z innymi aspektami naszej pracy.
 
-## Odbiorcy
+## 1.3. Odbiorcy
 
 Odbiorcami dokumentu są odpowiednio:
 - Opiekun projektu: mgr inż. Jan Cychnerski
@@ -126,10 +109,10 @@ Odbiorcami dokumentu są odpowiednio:
     - Jakub Dajczak
     - Anton Delinac
     - Stanisław Smykowski
-    - Mateusz Sowiński  
+    - Mateusz Sowiński
     - Miłosz Chojnacki
 
-## Terminologia
+## 1.4. Terminologia
 
 iOS – system operacyjny Apple Inc. dla urządzeń mobilnych iPhone, iPod touch oraz iPad.
 
@@ -147,9 +130,9 @@ App Store – platforma dystrybucji cyfrowej z aplikacjami dla iPada, iPhone'a o
 
 Tensorflow - biblioteka programistyczna napisana przez Google Brain Team. Wykorzystywana jest w uczeniu maszynowym i głębokich sieciach neuronowych.
 
-# Rezultaty projektu
+# 2. Rezultaty projektu
 
-## Założenia początkowe
+## 2.1. Założenia początkowe
 
 - rozbudowa zbioru danych (filmów polskich banknotów)
 
@@ -162,29 +145,29 @@ sieci neuronowych w czasie rzeczywistym
 
 - publikacja zbioru danych oraz kodu jako projekt open-source
 
-## Zakres wykonanych prac i ich charakterystyka
+## 2.2. Zakres wykonanych prac i ich charakterystyka
 
-### Publikacja zbioru danych oraz kodu
+### 2.2.1. Publikacja zbioru danych oraz kodu
 
 Wraz z zespołem odpowiedzialnym za aplikację mobilną na system Android założyliśmy z pomocą opiekuna repozytorium GitHub oraz stworzyliśmy projekt, na którym tworzymy zadania i przypisujemy do odpowiednich osób. Kod aplikacji udostępniamy na licencji GPL-3.0.
 
 Aktualnie posiadany zbiór danych udostępniliśmy w usłudze OneDrive, która pozwala nam na bieżąco aktualizować zbiór danych. W przyszłości planujemy udostępnić gotowy zbiór w odpowiednim miejscu, gdzie będzie ogólnodostępny.
 
-### Rozbudowa zbioru danych
+### 2.2.2. Rozbudowa zbioru danych
 
 Głównym zadaniem było posprzątanie danych, które otrzymaliśmy od poprzednich zespołów. Wraz z zespołem, który realizował aplikację na system Android, podzieliliśmy się po jednej osobie na banknot. Dodatkowo za radą opiekuna projektu, postanowiliśmy zebrać metadane na temat zdjęć, które posiadaliśmy. Posłużyły nam one, do jakich określenia danych potrzebujemy więcej. Podstawowymi parametrami zdjęć były: lokalizacja, oświetlanie, wyraźność zdjęcia, w jakiej ręce trzymany jest banknot (lub czy gdzieś leży), awers czy rewers banknot oraz możliwe zgięcia.
 
 Następnym etapem było wykonywanie zdjęć/filmów, na które przeznaczyliśmy czas świąteczny oraz styczeń. Jednak głównym problemem w zespole okazał się brak czasu spowodowany dużą liczbą projektów na uczelni.
 
-### Budowa i trening sieci neuronowych
+### 2.2.3. Budowa i trening sieci neuronowych
 
 Do treningu sieci korzystaliśmy z serwera DGX station udostępnionego nam przez Katedrę Inżynierii Biomedycznej. Do implementacji sieci neuronowej wykorzystano bibliotekę Tensorflow w wersji 2.4.1 opartą na języku Python 3.8.10. Komponenty fizyczne tj. model karty graficznej - użytej do treningu modelu predykcyjnego to NVIDIA A40.
 
-### Przygotowanie aplikacji mobilnej
+### 2.2.4. Przygotowanie aplikacji mobilnej
 
 Jako architekturę aplikacji wybrano architekturę MV (Model-View). Wzorzec MV(Model-View) jest popularnym wzorcem projektowym w tworzeniu oprogramowania, który oddziela dane i stan aplikacji (Model) od jej prezentacji (Widok). Model przechowuje dane aplikacji, a Widok je wyświetla. Widok aktualizuje model, gdy pojawiają się interakcje użytkownika, a model aktualizuje widok, gdy zmieniają się dane. Takie rozdzielenie problemów poprawia czytelność kodu, łatwość utrzymania i testowania.
 
-## Charakterystyka pracy zespołowej
+## 2.3. Charakterystyka pracy zespołowej
 
 Każda osoba w naszym zespole miała swoją rolę oraz zadania, za które była odpowiedzialna.
 <table>
@@ -241,31 +224,31 @@ Podczas sprzątania i analizy danych z poprzednich lat, wraz z zespołem, który
 |Stanisław Smykowski|50|
 |Mateusz Sowiński|500|
 
-## Osiągnięte wyniki
+## 2.4. Osiągnięte wyniki
 
-### Sieć neuronowa
+### 2.4.1. Sieć neuronowa
 
 Wyniki sieci nie robią wrażenia, jednak pozostaje cały semestr na szkolenie tej sieci.
 
-### Aplikacja mobilna
+### 2.4.2. Aplikacja mobilna
 
 Działa, implementuje część wytycznych skierowwanych do osób niewidomych.
 
-## Rozbieżności i zmiany w realizacji projektu
+## 2.5. Rozbieżności i zmiany w realizacji projektu
 
 Problematycznym okazał się czas i pogodzenie zadań wraz z rosnącą liczbą zadań i projektów pod koniec semestru. W planach było wykonanie szczegółowej instrukcji na temat "Jak poprawnie robić zdjęcia banknotom", jednak taka nie powstała. Zbieranie danych również okazało się problematyczne - również związane z brakiem czasu, ale i wyjazdami poszczególnych członków zespołu. Planujemy przeznaczyć na to początek II semestru, korzystając z miarę spokojnego początku.
 
-## Postanowienia
+## 2.6. Postanowienia
 
 Na drugi semestr planujemy przygotować finalną aplikację mobilną, z pomocą finansową udostępnić ją w sklepie App Store. Sieć neuronową, którą przygotowujemy, chcemy doszkolić i wybrać najlepszą pomiędzy dwoma zespołami (Android i iOS). Chcemy również przeprowadzić testy z potencjalnymi użytkownikami.
 
-## Plany na kolejny semestr prac
+## 2.7. Plany na kolejny semestr prac
 
 * Wypuszczenie aplikacji do sklepu
 * Wybranie najlepszej sieci neuronowej
 * Testy z użytkownikami
 
-# Załączniki
+# 3. Załączniki
 
 _Tabela. 3.1. Specyfikacja opracowanych dokumentów w 1 semestrze_
 

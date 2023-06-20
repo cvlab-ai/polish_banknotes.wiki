@@ -64,43 +64,32 @@ Politechnika Gdańska
 </table>
 
 ***
-# **Spis treści**
+<h2>Spis treści</h2>
 
-1. [Wprowadzenie - o dokumencie](#wprowadzenie---o-dokumencie)
+- [1. Wprowadzenie - o dokumencie](#1-wprowadzenie---o-dokumencie)
+  - [1.1. Cel dokumentu](#11-cel-dokumentu)
+  - [1.2. Odbiorcy](#12-odbiorcy)
+  - [1.3. Terminologia](#13-terminologia)
+- [2. Cel i założenia projektu](#2-cel-i-założenia-projektu)
+  - [2.1. Cel projektu](#21-cel-projektu)
+  - [2.2. Założenia projektu](#22-założenia-projektu)
+- [3. Organizacja projektu](#3-organizacja-projektu)
+  - [3.1. Zespół projektowy](#31-zespół-projektowy)
+  - [3.2. Nadzór nad projektem](#32-nadzór-nad-projektem)
+  - [3.3. Infrastruktura komunikacyjna](#33-infrastruktura-komunikacyjna)
+  - [3.4. Zarządzanie jakością w projekcie](#34-zarządzanie-jakością-w-projekcie)
+- [4. Analiza ryzyka i zarządzanie ryzykiem w projekcie](#4-analiza-ryzyka-i-zarządzanie-ryzykiem-w-projekcie)
 
-    1. [Cel dokumentu](#cel-dokumentu)
+# 1. Wprowadzenie - o dokumencie
 
-    2. [Odbiorcy](#odbiorcy)
-
-    3. [Terminologia](#terminologia)
-
-2. [Cel i założenia projektu](#cel-i-założenia-projektu)
-
-    1. [Cel projektu](#cel-projektu)
-
-    2. [Założenia projektu](#założenia-projektu)
-
-3. [Organizacja projektu](#organizacja-projektu)
-
-    1. [Zespół projektowy](#zespół-projektowy)
-
-    2. [Nadzór nad projektem](#nadzór-nad-projektem)
-
-    3. [Infrastruktura komunikacyjna](#infrastruktura-komunikacyjna)
-
-    4. [Zarządzanie jakością w projekcie](#zarządzanie-jakością-w-projekcie)
-
-4. [Analiza ryzyka i zarządzanie ryzykiem w projekcie](#analiza-ryzyka-i-zarządzanie-ryzykiem-w-projekcie)
-
-# Wprowadzenie - o dokumencie
-
-## Cel dokumentu
+## 1.1. Cel dokumentu
 
 Celem dokumentu jest uporządkowanie podstawowych informacji o projekcie, wykonawcach, temacie, zakresie projektu, wstępnie planowanym zakresie prac, zarządzaniu jakością i wykonanie uproszczonej analizy ryzyka.
 
- ## Odbiorcy
+## 1.2. Odbiorcy
 
 Odbiorcami dokumentu są odpowiednio:
+
 - Opiekun projektu: mgr inż. Jan Cychnerski
 - Koordynator katedralny: dr inż. Jarosław Kuchta, prof. uczelni
 - Członkowie zespołu projektowego:
@@ -110,7 +99,7 @@ Odbiorcami dokumentu są odpowiednio:
     - Mateusz Sowiński  
     - Miłosz Chojnacki
 
- ## Terminologia
+## 1.3. Terminologia
 
 iOS – system operacyjny Apple Inc. dla urządzeń mobilnych iPhone, iPod touch oraz iPad.
 
@@ -124,22 +113,22 @@ Discord – bezpłatna usługa internetowa oparta na chmurze, służąca do rozm
 
 Messenger (inaczej: Facebook Messenger) – komunikator internetowy stworzony przez Metę. Służy do wysyłania wiadomości, zdjęć, filmów, naklejek i innych plików, a także pozwala reagować na wiadomości znajomych i wchodzić w interakcje z botami.
 
- # Cel i założenia projektu
+# 2. Cel i założenia projektu
 
- ## Cel projektu
+## 2.1. Cel projektu
 
 Celem projektu jest rozwój aplikacji mobilnej dla osób niewidomych, która umożliwi rozpoznawanie w czasie rzeczywistym polskich banknotów, na podstawie obrazu z kamery
 
- ## Założenia projektu
+## 2.2. Założenia projektu
 
 - Rozbudowa zbioru danych (filmów polskich banknotów)
 - Budowa, trening i testy sieci neuronowych do detekcji i/lub klasyfikacji obrazów banknotów
 - Implementacja aplikacji mobilnej na system IOS przystosowanej do wykorzystania przez osoby niewidome oraz niedowidzące, umożliwiającej uruchomienie wytworzonych sieci neuronowych w czasie rzeczywistym
 - Publikacja zbioru danych oraz kodu jako projekt open-source
 
- # Organizacja projektu
+# 3. Organizacja projektu
 
- ## Zespół projektowy
+## 3.1. Zespół projektowy
 
 Tabela 3.1. Członkowie zespołu projektowego
 <table>
@@ -181,7 +170,7 @@ Tabela 3.1. Członkowie zespołu projektowego
     </tr>
 </table>
 
- ## Nadzór nad projektem
+## 3.2. Nadzór nad projektem
 
 Tabela 3.2. Osoby pełniące nadzór nad projektem
 
@@ -212,7 +201,7 @@ Tabela 3.2. Osoby pełniące nadzór nad projektem
     </tr>
 </table>
 
- ## Infrastruktura komunikacyjna
+## 3.3. Infrastruktura komunikacyjna
 
 1. Komunikacja z klientem/opiekunem projektu:
     * komunikacja odbywała się w sposób hybrydowy,
@@ -238,14 +227,15 @@ Tabela 3.2. Osoby pełniące nadzór nad projektem
     - Rozwiązywanie zaistniałych konfliktów
     - Wsparcie swoją wiedzą innych członków zespołu
 
- ## Zarządzanie jakością w projekcie
+## 3.4. Zarządzanie jakością w projekcie
 
 Zapewnienie jakości w projekcie odbywa się przez:
+
 - Sprawdzenia poprawności/jakości kodu/dokumentacji/zbioru danych (pull request)
 - Wewnętrzne testy manualne sprawdzające jakość wprowadzonych zmian
 - Spotkania z opiekunem/klientem, gdzie ustalany jest zakres prac na najbliższy okres, oraz datę następnego spotkania
 
-# Analiza ryzyka i zarządzanie ryzykiem w projekcie
+# 4. Analiza ryzyka i zarządzanie ryzykiem w projekcie
 
 Tabela 4.1. Ryzyka w projekcie
 <table>
@@ -290,7 +280,7 @@ Tabela 4.1. Ryzyka w projekcie
         <td>Niska intuicyjność użytkowania aplikacji</td>
         <td>15%</td>
         <td>Użytkownicy nie znają funkcji dostępnych w aplikacji, mają problemy z użytkowaniem aplikacji</td>
-        <td>Eskalacja problemu do opiekuna projektu; Konsultacje z doświadczonym Analitykiem Biznesowym lub Managerem Projektu w celu lepszego poznania potrzeb klienta. Alternatywnie: zebranie feedbacku od użytkowników aplikacji. 
+        <td>Eskalacja problemu do opiekuna projektu; Konsultacje z doświadczonym Analitykiem Biznesowym lub Managerem Projektu w celu lepszego poznania potrzeb klienta. Alternatywnie: zebranie feedbacku od użytkowników aplikacji.
 Na podstawie zebranej wiedzy należy dostosować funkcje w systemie do potrzeb klienta
 </td>
     </tr>
