@@ -207,7 +207,7 @@ Wyniki sieci nie robią wrażenia, jednak pozostaje cały semestr na szkolenie t
 
 ### 2.4.2 Aplikacja mobilna
 
-Działa, implementuje część wytycznych skierowwanych do osób niewidomych.
+Aplikacja przechwytuje klatki z tylnej domyślnej kamery, które są następnie wyświetlane na ekranie urządzenia mobilnego. Dla każdej klatki przeprowadzana jest klasyfikacja, która aktualizuje widok aplikacji. Aplikacja wspiera VoiceOver, czyli czytnik ekranu od firmy Apple dostępny na każdym urządzeniu od firmy Apple. Dodatkowo, aplikacja automatycznie wykrywa, gdy kolejne klatki są zbyt słabo oświetlone (oświetlenie klatki mierzone jest w luksach), włącza automatycznie latarkę wbudowaną w telefon, na krótki okres czasu, powiadamiając jednocześnie o tym użytkownika komunikatem głosowym. Nasza aplikacja została przetestowana na urządzeniach nowszych jak i starszych, zależało nam, aby użytkownik mógł korzystać z wszystkich funkcjonalności aplikacji w sposób płynny i przyjazny bez potrzeby posiadania najnowaszego modelu teledfonu, dlatego klasyfikacja została ograniczona tylko do niektórych klatek przechwytywanych przez kamere telefonu.
 
 ## 2.5. Rozbieżności i zmiany w realizacji projektu
 
